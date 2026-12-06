@@ -1,0 +1,1984 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173e35"><title>非遗中餐名录地图</title>
+<style>*{box-sizing:border-box}html{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#23362d;background:#faf9f4;color-scheme:light}body{margin:0}button,input{font:inherit}button,summary{cursor:pointer}button{color:inherit;background:none;border:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c56935;outline-offset:3px}header{min-height:76px;border-bottom:1px solid #d9d9ca;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);gap:12px;background:#fffefa}.brand,nav,.examples,.mapfoot{display:flex;align-items:center}.brand{gap:12px}.brand strong{font:700 27px SimSun,serif}.brand span{border-left:1px solid #aaa999;padding-left:13px;font-size:14px}.seal{background:#a84632;color:#fff9e7;padding:4px 6px;border:3px double #fff4d7;outline:1px solid #a84632;font:700 23px SimSun,serif;border-radius:3px}nav{gap:6px}nav button{padding:10px 15px;border-radius:5px;font-size:15px}nav button[aria-pressed=true]{background:#e4ede4;color:#194e3c;font-weight:bold}main{width:min(1420px,90%);margin:auto}.intro{display:grid;grid-template-columns:1.22fr 1fr;gap:6%;align-items:center;padding:46px 0 34px}small,.searchbox label{font-size:14px;font-weight:650;color:#506759}.intro small{color:#98603a}.intro h1{font:700 clamp(32px,3.7vw,60px)/1.2 SimSun,"Songti SC",serif;margin:13px 0}.intro h1 span{color:#32664e}.intro p,.asidehead p,.notes p,#storage{line-height:1.7;color:#57665a}.intro p{margin:0}.search{display:flex;align-items:center;border:1px solid #9eaf9d;border-radius:7px;background:white;margin:8px 0;padding:0 14px;gap:10px}.search:focus-within{outline:2px solid #488167}.search span{font-size:27px}.search input{min-width:0;width:100%;outline:none;border:0;font-size:16px;padding:13px 0}.examples{gap:8px;font-size:14px;color:#616959}.examples button,#filters button{padding:3px 8px;border-radius:4px;background:#eceee4;font-size:14px}.spread{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(285px,1fr);gap:18px}.mapbox,aside{border:1px solid #cbd2c3;border-radius:12px;overflow:hidden}.mapbox{display:flex;flex-direction:column;background-color:#e6edde;background-image:radial-gradient(#496a521f .8px,transparent .8px);background-size:8px 8px}.mapheading,.mapfoot,.asidehead{padding:19px 23px}.mapheading,.mapfoot{display:flex;justify-content:space-between;align-items:center}.mapheading button,#save{border:1px solid #a7b8a5;border-radius:5px;padding:6px 12px;background:#fffaf0;font-size:14px}h2{font:700 28px/1.35 SimSun,"Songti SC",serif;margin:5px 0}.mapfoot{margin-top:auto;border-top:1px solid #c6d1be;font-size:14px;color:#415847}.mapfoot i{display:inline-block;width:10px;height:10px;background:#407759;margin-right:6px}#map{flex:1;align-content:center;padding:0 8px}aside{background:#fffefa;display:flex;flex-direction:column;max-height:620px}.asidehead{border-bottom:1px solid #dddccf}.asidehead p{font-size:14px;margin:3px 0 0}#filters{display:flex;gap:5px;flex-wrap:wrap;padding:0 16px}#filters:not(:empty){padding-block:8px}#list{overflow:auto;min-height:190px}.entry{padding:16px 22px;text-align:left;width:100%;border-bottom:1px solid #e4e4d8;display:block}.entry:hover{background:#eff3e8}.entry b{display:block;font:600 19px/1.5 SimSun,serif}.entry span{display:block;font-size:14px;color:#586c5b;margin-top:5px}.empty{padding:15px 22px;line-height:1.8}.notes{padding:18px 2px;margin-bottom:24px;font-size:15px}.notes a,#sources a{color:#276048}.notes p{max-width:85ch}dialog{border:1px solid #a5b49d;border-radius:12px;padding:30px;width:min(480px,92%);color:inherit;background:#fffdf5}dialog::backdrop{background:#0c261e66}.close{float:right;font-size:26px}.close:hover{color:#ae4532}dialog h2{margin:14px 0}dl{display:grid;grid-template-columns:90px 1fr;row-gap:10px;line-height:1.6}dt{color:#657264}dd{margin:0}#sources a{display:block;margin:9px 0}#save{background:#275c47;color:white;padding:10px 18px;margin-top:10px}#storage:empty{display:none}#storage{font-size:14px;padding:0 18px}@media(max-width:800px){header{padding:14px 5%;flex-wrap:wrap}nav button{padding:7px 9px}.intro{grid-template-columns:1fr;gap:22px;padding:26px 0 20px}.spread{grid-template-columns:1fr}.mapheading,.mapfoot,.asidehead{padding:14px 16px}aside{max-height:530px}.mapfoot{font-size:13px}}@media(max-width:500px){.brand span{font-size:13px}nav{width:100%}main{width:94%}.intro{padding-inline:6px}.mapbox,aside{border-radius:8px}}
+</style>
+<header><div class="brand"><strong>非遗中餐名录地图</strong></div><nav aria-label="主导航"><button data-view="atlas" aria-pressed="true">地图探索</button><button data-view="fav">我的收藏</button><button data-view="recent">浏览记录</button></nav></header>
+<main><section class="intro"><div><small>世界级非遗专题 · 2026 年“中餐”申遗档案</small><h1>非遗中餐<span>名录地图</span></h1></div>
+<div class="searchbox"><label for="query">查地点 · 查中餐</label><div class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="输入省市、菜名或技艺名称" autocomplete="off"></div><div class="examples">试着搜 <button>福建</button><button>佛跳墙</button><button>沙县小吃</button></div></div></section>
+<section class="spread"><article class="mapbox"><div class="mapheading"><div><small>地域分布</small><h2 id="mapTitle">全国总览</h2></div><button id="reset">返回全国</button></div><div id="map" aria-label="互动区域地图"></div><div class="mapfoot"><span>全国 · 省级地区</span><span>点击地区查看条目</span></div></article>
+<aside><div class="asidehead"><small id="crumb">全国</small><h2 id="listTitle">地方技艺</h2><p id="summary" aria-live="polite"></p></div><div id="filters"></div><div id="list"></div><p id="storage" role="status"></p></aside></section>
+<details class="notes"><summary>收录范围与资料来源</summary><p>世界级入选项目为“中餐——中国人关于食物烹饪及享用的知识和实践”。本站按 UNESCO 第 02444 号申报档案中 ICH inventory（70212）第 2–28 页的 76 个编号整理。同一条目可涉及多个地区。项目简介和展开后的中文译文均据该附件整理。</p><p><a href="https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444" target="_blank" rel="noopener">联合国教科文组织项目档案</a></p></details></main>
+<style>
+nav{flex-wrap:wrap}
+#detail{width:min(580px,94vw);max-height:88vh}
+#detail dl{grid-template-columns:6em minmax(0,1fr)}
+#detail details{margin:.9rem 0;border:1px solid #afbfaf;border-radius:6px;background:#f0f4ec}
+#detail details summary{padding:.8rem 1rem;color:#24513c;font-weight:600}
+#detail details p{padding:0 1rem;line-height:1.85}
+#save+button{border:1px solid #93513e;border-radius:5px;color:#713b2d;padding:9px 14px;margin-left:8px}
+#save+button[aria-pressed=true]{background:#884635;color:white}
+.citation{border-top:1px solid #d8ddce;padding-top:12px;font-size:14px;line-height:1.6;color:#586659}
+</style>
+<style>
+#detail[open]{display:flex;flex-direction:column;padding:0;overflow:hidden}
+#detail .dialog-head{position:relative;padding:24px 52px 12px 24px;border-bottom:1px solid #d8ddce}
+#detail .dialog-head h2{margin:8px 0 0}
+#detail .dialog-body{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 24px 24px}
+#facts{column-gap:1.4rem}#facts dd p{margin:0 0 .45em}
+#detail #save:not([aria-pressed=true]){background:transparent;color:#285845;border:1px solid #285845}
+#detail #save[aria-pressed=true]{background:#285845;color:white}
+</style>
+<dialog id="detail" aria-labelledby="dName"><div class="dialog-head"><button class="close" aria-label="关闭详情">×</button><small>参与申报的地方技艺</small><h2 id="dName"></h2></div><div class="dialog-body"><dl id="facts"></dl><div id="sources"></div><button class="primary" id="save"></button></div></dialog>
+<script>window.catalog = [
+  {
+    "id": "ich-14668",
+    "name": "聚春园佛跳墙制作技艺",
+    "aliases": [
+      "佛跳墙"
+    ],
+    "province": "福建省",
+    "city": "福州市",
+    "district": "",
+    "area": "福建省福州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14668.html"
+      ],
+      [
+        "福建省人民政府 · 参与申报记录",
+        "https://www.fj.gov.cn/xwdt/fjyw/202612/t20261202_7257343.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23591",
+    "name": "小吃制作技艺（沙县小吃制作技艺）",
+    "aliases": [
+      "沙县小吃"
+    ],
+    "province": "福建省",
+    "city": "三明市",
+    "district": "",
+    "area": "福建省三明市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/23591.html"
+      ],
+      [
+        "福建省人民政府 · 参与申报记录",
+        "https://www.fj.gov.cn/xwdt/fjyw/202612/t20261202_7257343.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23798",
+    "name": "素食制作技艺（绿柳居素食烹制技艺）",
+    "aliases": [
+      "绿柳居素食"
+    ],
+    "province": "江苏省",
+    "city": "南京市",
+    "district": "",
+    "area": "江苏省南京市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23798.html"
+      ],
+      [
+        "江苏省文化和旅游厅 · 参与申报记录",
+        "https://www.jsxc.gov.cn/xcdt/202612/t20261202_98167.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23627",
+    "name": "徐州伏羊食俗",
+    "aliases": [
+      "伏羊节",
+      "伏羊宴"
+    ],
+    "province": "江苏省",
+    "city": "徐州市",
+    "district": "",
+    "area": "江苏省徐州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23627/"
+      ],
+      [
+        "江苏省文化和旅游厅 · 参与申报记录",
+        "https://www.jsxc.gov.cn/xcdt/202612/t20261202_98167.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23586",
+    "name": "川菜烹饪技艺",
+    "aliases": [
+      "川菜",
+      "四川菜"
+    ],
+    "province": "四川省",
+    "city": "",
+    "district": "",
+    "area": "四川省",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23586.html"
+      ],
+      [
+        "封面新闻 · 中餐参与项目",
+        "https://kandian.sina.cn/article_1496814565_593793e5020029eab.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23598",
+    "name": "凯里酸汤鱼制作技艺",
+    "aliases": [
+      "凯里酸汤鱼",
+      "酸汤鱼"
+    ],
+    "province": "贵州省",
+    "city": "黔东南苗族侗族自治州",
+    "district": "凯里市",
+    "area": "贵州省黔东南苗族侗族自治州凯里市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/Article/Index/detail?id=23598"
+      ],
+      [
+        "江苏宣传网 · 申报工作组访谈",
+        "https://www.jsxc.gov.cn/whwy/whcc/202612/t20261202_98147.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "ich-15310",
+    "name": "装泥鱼习俗",
+    "aliases": [
+      "装泥鱼"
+    ],
+    "province": "广东省",
+    "city": "珠海市",
+    "district": "斗门区",
+    "area": "广东省珠海市斗门区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/15310/"
+      ],
+      [
+        "江苏宣传网 · 申报工作组访谈",
+        "https://www.jsxc.gov.cn/whwy/whcc/202612/t20261202_98147.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14754",
+    "name": "上海本帮菜肴传统烹饪技艺",
+    "aliases": [
+      "本帮菜",
+      "上海菜"
+    ],
+    "province": "上海市",
+    "city": "",
+    "district": "黄浦区",
+    "area": "上海市黄浦区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/14754.html"
+      ],
+      [
+        "江苏宣传网 · 申报工作组访谈",
+        "https://www.jsxc.gov.cn/whwy/whcc/202612/t20261202_98147.shtml"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14657",
+    "name": "烤鸭技艺（全聚德挂炉烤鸭技艺）",
+    "aliases": [
+      "北京烤鸭",
+      "全聚德烤鸭"
+    ],
+    "province": "北京市",
+    "city": "",
+    "district": "",
+    "area": "北京市全聚德（集团）股份有限公司",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14657"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14656",
+    "name": "烤鸭技艺（便宜坊焖炉烤鸭技艺）",
+    "aliases": [
+      "北京烤鸭",
+      "便宜坊烤鸭"
+    ],
+    "province": "北京市",
+    "city": "",
+    "district": "",
+    "area": "北京便宜坊烤鸭集团有限公司",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14656"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14658",
+    "name": "牛羊肉烹制技艺（东来顺涮羊肉制作技艺）",
+    "aliases": [
+      "涮羊肉",
+      "北京涮羊肉"
+    ],
+    "province": "北京市",
+    "city": "",
+    "district": "",
+    "area": "北京市东来顺集团有限责任公司",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14658/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14639",
+    "name": "腐乳酿造技艺（王致和腐乳酿造技艺）",
+    "aliases": [
+      "王致和腐乳"
+    ],
+    "province": "北京市",
+    "city": "",
+    "district": "海淀区",
+    "area": "北京市海淀区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14639/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14640",
+    "name": "酱菜制作技艺（六必居酱菜制作技艺）",
+    "aliases": [
+      "六必居酱菜"
+    ],
+    "province": "北京市",
+    "city": "",
+    "district": "",
+    "area": "北京六必居食品有限公司",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14640"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14641",
+    "name": "榨菜传统制作技艺（涪陵榨菜传统制作技艺）",
+    "aliases": [
+      "涪陵榨菜"
+    ],
+    "province": "重庆市",
+    "city": "",
+    "district": "涪陵区",
+    "area": "重庆市涪陵区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14641/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14644",
+    "name": "传统面食制作技艺（天津“狗不理”包子制作技艺）",
+    "aliases": [
+      "狗不理包子",
+      "天津狗不理包子"
+    ],
+    "province": "天津市",
+    "city": "",
+    "district": "和平区",
+    "area": "天津市和平区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/14644.html"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23794",
+    "name": "传统面食制作技艺（兰州牛肉面制作技艺）",
+    "aliases": [
+      "兰州牛肉面",
+      "兰州拉面",
+      "兰州牛肉拉面"
+    ],
+    "province": "甘肃省",
+    "city": "兰州市",
+    "district": "",
+    "area": "甘肃省兰州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23794.html"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14651",
+    "name": "月饼传统制作技艺（安琪广式月饼制作技艺）",
+    "aliases": [
+      "广式月饼",
+      "广东月饼"
+    ],
+    "province": "广东省",
+    "city": "",
+    "district": "",
+    "area": "广东省安琪食品有限公司",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14651/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14663",
+    "name": "牛羊肉烹制技艺（烤全羊技艺）",
+    "aliases": [
+      "烤全羊"
+    ],
+    "province": "内蒙古自治区",
+    "city": "阿拉善盟",
+    "district": "",
+    "area": "内蒙古自治区阿拉善盟",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14663.html"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23799",
+    "name": "牛羊肉烹制技艺（宁夏手抓羊肉制作技艺）",
+    "aliases": [
+      "手抓羊肉"
+    ],
+    "province": "宁夏回族自治区",
+    "city": "吴忠市",
+    "district": "",
+    "area": "宁夏回族自治区吴忠市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23799.html"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14752",
+    "name": "泡菜制作技艺（朝鲜族泡菜制作技艺）",
+    "aliases": [
+      "朝鲜族泡菜"
+    ],
+    "province": "吉林省",
+    "city": "延边朝鲜族自治州",
+    "district": "延吉市",
+    "area": "吉林省延吉市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14752/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23584",
+    "name": "徽菜烹饪技艺",
+    "aliases": [
+      "徽菜",
+      "安徽菜"
+    ],
+    "province": "安徽省",
+    "city": "",
+    "district": "",
+    "area": "安徽省",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23584.html"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14653",
+    "name": "同盛祥牛羊肉泡馍制作技艺",
+    "aliases": [
+      "羊肉泡馍",
+      "牛肉泡馍"
+    ],
+    "province": "陕西省",
+    "city": "西安市",
+    "district": "",
+    "area": "陕西省西安市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14653/"
+      ],
+      [
+        "凤凰网 · 陕西参与项目报道",
+        "https://news.ifeng.com/c/8yYFqSGINS0"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23792",
+    "name": "传统面食制作技艺（老孙家羊肉泡馍制作技艺）",
+    "aliases": [
+      "羊肉泡馍"
+    ],
+    "province": "陕西省",
+    "city": "",
+    "district": "",
+    "area": "陕西省",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/23792.html"
+      ],
+      [
+        "凤凰网 · 陕西参与项目报道",
+        "https://news.ifeng.com/c/8yYFqSGINS0"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23793",
+    "name": "传统面食制作技艺（西安贾三灌汤包子制作技艺）",
+    "aliases": [
+      "贾三灌汤包",
+      "灌汤包"
+    ],
+    "province": "陕西省",
+    "city": "",
+    "district": "",
+    "area": "陕西省",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23793/"
+      ],
+      [
+        "凤凰网 · 陕西参与项目报道",
+        "https://news.ifeng.com/c/8yYFqSGINS0"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23595",
+    "name": "米粉制作技艺（柳州螺蛳粉制作技艺）",
+    "aliases": [
+      "螺蛳粉",
+      "柳州螺丝粉"
+    ],
+    "province": "广西壮族自治区",
+    "city": "柳州市",
+    "district": "",
+    "area": "广西壮族自治区柳州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/ccr_detail/23595/"
+      ],
+      [
+        "极目新闻 · 中餐申报子项报道",
+        "https://news.ifeng.com/c/8yXAihTLmA8"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23596",
+    "name": "米粉制作技艺（桂林米粉制作技艺）",
+    "aliases": [
+      "桂林米粉"
+    ],
+    "province": "广西壮族自治区",
+    "city": "桂林市",
+    "district": "",
+    "area": "广西壮族自治区桂林市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/Article/Index/detail?id=23596"
+      ],
+      [
+        "桂林日报 · 申报社区实践",
+        "https://news.guilinlife.com/article/5ljn6b7b1840e2442983.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23592",
+    "name": "小吃制作技艺（逍遥胡辣汤制作技艺）",
+    "aliases": [
+      "胡辣汤"
+    ],
+    "province": "河南省",
+    "city": "周口市",
+    "district": "西华县",
+    "area": "河南省周口市西华县",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23592.html"
+      ],
+      [
+        "河南日报 · 河南参与项目",
+        "https://www.henandaily.cn/news/2026/1202/1272445.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14669",
+    "name": "真不同洛阳水席制作技艺",
+    "aliases": [
+      "洛阳水席"
+    ],
+    "province": "河南省",
+    "city": "洛阳市",
+    "district": "",
+    "area": "河南省洛阳市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14669/"
+      ],
+      [
+        "河南日报 · 河南参与项目",
+        "https://www.henandaily.cn/news/2026/1202/1272445.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14728",
+    "name": "五芳斋粽子制作技艺",
+    "aliases": [
+      "嘉兴粽子",
+      "五芳斋粽子"
+    ],
+    "province": "浙江省",
+    "city": "嘉兴市",
+    "district": "",
+    "area": "浙江省嘉兴市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14728/"
+      ],
+      [
+        "杭州政协网 · 浙江参与项目",
+        "https://www.hzzx.gov.cn/content/2026-12/02/content_9379644.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14654",
+    "name": "火腿制作技艺（金华火腿腌制技艺）",
+    "aliases": [
+      "金华火腿"
+    ],
+    "province": "浙江省",
+    "city": "金华市",
+    "district": "",
+    "area": "浙江省金华市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14654"
+      ],
+      [
+        "杭州政协网 · 浙江参与项目",
+        "https://www.hzzx.gov.cn/content/2026-12/02/content_9379644.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23791",
+    "name": "传统面食制作技艺（缙云烧饼制作技艺）",
+    "aliases": [
+      "缙云烧饼"
+    ],
+    "province": "浙江省",
+    "city": "丽水市",
+    "district": "缙云县",
+    "area": "浙江省丽水市缙云县",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23791.html"
+      ],
+      [
+        "杭州政协网 · 浙江参与项目",
+        "https://www.hzzx.gov.cn/content/2026-12/02/content_9379644.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23790",
+    "name": "传统面食制作技艺（邵永丰麻饼制作技艺）",
+    "aliases": [
+      "邵永丰麻饼"
+    ],
+    "province": "浙江省",
+    "city": "衢州市",
+    "district": "柯城区",
+    "area": "浙江省衢州市柯城区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/23790.html"
+      ],
+      [
+        "杭州政协网 · 浙江参与项目",
+        "https://www.hzzx.gov.cn/content/2026-12/02/content_9379644.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14636",
+    "name": "豆瓣传统制作技艺（郫县豆瓣传统制作技艺）",
+    "aliases": [
+      "郫县豆瓣",
+      "郫县豆瓣酱"
+    ],
+    "province": "四川省",
+    "city": "成都市",
+    "district": "郫都区",
+    "area": "四川省郫县",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/Article/Index/detail?id=14636"
+      ],
+      [
+        "封面新闻 · 中餐参与项目",
+        "https://kandian.sina.cn/article_1496814565_593793e5020029eab.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14637",
+    "name": "豆豉酿制技艺（永川豆豉酿制技艺）",
+    "aliases": [
+      "永川豆豉"
+    ],
+    "province": "重庆市",
+    "city": "",
+    "district": "",
+    "area": "重庆市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14637.html"
+      ],
+      [
+        "封面新闻 · 中餐参与项目",
+        "https://kandian.sina.cn/article_1496814565_593793e5020029eab.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14638",
+    "name": "豆豉酿制技艺（潼川豆豉酿制技艺）",
+    "aliases": [
+      "潼川豆豉"
+    ],
+    "province": "四川省",
+    "city": "绵阳市",
+    "district": "三台县",
+    "area": "四川省三台县",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14638/"
+      ],
+      [
+        "封面新闻 · 中餐参与项目",
+        "https://kandian.sina.cn/article_1496814565_593793e5020029eab.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14665",
+    "name": "酱肉制作技艺（亓氏酱香源肉食酱制技艺）",
+    "aliases": [
+      "亓氏酱肉"
+    ],
+    "province": "山东省",
+    "city": "济南市",
+    "district": "莱芜区",
+    "area": "山东省莱芜市莱城区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14665.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-15091",
+    "name": "渔民开洋、谢洋节",
+    "aliases": [
+      "开洋节",
+      "谢洋节"
+    ],
+    "province": "山东省",
+    "city": "青岛市",
+    "district": "即墨区",
+    "area": "山东省即墨市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/15091.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14649",
+    "name": "周村烧饼制作技艺",
+    "aliases": [
+      "周村烧饼"
+    ],
+    "province": "山东省",
+    "city": "淄博市",
+    "district": "",
+    "area": "山东省淄博市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/art/detail/id/14649.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14759",
+    "name": "龙口粉丝传统制作技艺",
+    "aliases": [
+      "龙口粉丝"
+    ],
+    "province": "山东省",
+    "city": "烟台市",
+    "district": "招远市",
+    "area": "山东省招远市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14759.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14727",
+    "name": "孔府菜烹饪技艺",
+    "aliases": [
+      "孔府菜"
+    ],
+    "province": "山东省",
+    "city": "济宁市",
+    "district": "曲阜市",
+    "area": "山东省曲阜市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14727/"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23813",
+    "name": "豆腐传统制作技艺",
+    "aliases": [
+      "泰山豆腐"
+    ],
+    "province": "山东省",
+    "city": "泰安市",
+    "district": "泰山区",
+    "area": "山东省泰安市泰山区",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23813.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-15092",
+    "name": "渔民开洋、谢洋节",
+    "aliases": [
+      "开洋节",
+      "谢洋节"
+    ],
+    "province": "山东省",
+    "city": "威海市",
+    "district": "荣成市",
+    "area": "山东省荣成市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/15092/"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-15093",
+    "name": "渔民开洋、谢洋节",
+    "aliases": [
+      "开洋节",
+      "谢洋节"
+    ],
+    "province": "山东省",
+    "city": "日照市",
+    "district": "",
+    "area": "山东省日照市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/15093.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14758",
+    "name": "德州扒鸡制作技艺",
+    "aliases": [
+      "德州扒鸡"
+    ],
+    "province": "山东省",
+    "city": "德州市",
+    "district": "",
+    "area": "山东省德州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14758.html"
+      ],
+      [
+        "大众新闻 · 山东参与项目",
+        "https://www.dzwww.com/news/sdnews/202612/t20261202_18354030.htm"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23593",
+    "name": "小吃制作技艺（火宫殿臭豆腐制作技艺）",
+    "aliases": [
+      "长沙臭豆腐",
+      "火宫殿臭豆腐"
+    ],
+    "province": "湖南省",
+    "city": "长沙市",
+    "district": "",
+    "area": "湖南省长沙市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/Article/Index/detail?id=23593"
+      ],
+      [
+        "湖南日报 · 参与项目报道",
+        "https://m.voc.com.cn/xhn/news/202612/34416638.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-14726",
+    "name": "直隶官府菜烹饪技艺",
+    "aliases": [
+      "直隶官府菜"
+    ],
+    "province": "河北省",
+    "city": "保定市",
+    "district": "",
+    "area": "河北省保定市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/14726.html"
+      ],
+      [
+        "河北省文化和旅游厅 · 参与项目报道",
+        "https://whly.hebei.gov.cn/c/2026-12-03/587174.html"
+      ]
+    ]
+  },
+  {
+    "id": "ich-23585",
+    "name": "潮州菜烹饪技艺",
+    "aliases": [
+      "潮州菜",
+      "潮菜"
+    ],
+    "province": "广东省",
+    "city": "潮州市",
+    "district": "",
+    "area": "广东省潮州市",
+    "sources": [
+      [
+        "中国非物质文化遗产网 · 项目名与申报地区或单位",
+        "https://www.ihchina.cn/project_details/23585/"
+      ],
+      [
+        "封面新闻 · 中餐参与项目",
+        "https://kandian.sina.cn/article_1496814565_593793e5020029eab.html"
+      ]
+    ]
+  },
+  {
+    "id": "zj-2009-185",
+    "name": "天竺筷制作技艺",
+    "aliases": [
+      "天竺筷",
+      "杭州天竺筷"
+    ],
+    "province": "浙江省",
+    "city": "杭州市",
+    "district": "拱墅区",
+    "area": "杭州市拱墅区",
+    "sources": [
+      [
+        "浙江省政府公报 · 项目名与申报地区或单位",
+        "https://zjdy.zjdafw.gov.cn/zjzb/ZJZB-2009-22-11.pdf#page=5"
+      ],
+      [
+        "杭州政协网 · 浙江参与项目",
+        "https://www.hzzx.gov.cn/content/2026-12/02/content_9379644.htm"
+      ]
+    ]
+  }
+];
+</script><script>// Equal-sized tiles convey relative location; they do not encode boundaries or area.
+(() => {
+  const positions = [
+    ["黑龙江",7,0], ["吉林",7,1], ["辽宁",7,2],
+    ["新疆",0,2], ["内蒙古",4,1], ["甘肃",2,2], ["宁夏",3,2],
+    ["北京",5,2], ["天津",6,2], ["青海",1,3], ["陕西",3,3],
+    ["山西",4,3], ["河北",5,3], ["山东",6,3],
+    ["西藏",0,4], ["四川",1,4], ["重庆",2,4], ["河南",4,4],
+    ["安徽",5,4], ["江苏",6,4], ["上海",7,4],
+    ["云南",1,5], ["贵州",2,5], ["湖南",3,5], ["湖北",4,5],
+    ["江西",5,5], ["浙江",6,5], ["广西",3,6], ["广东",4,6],
+    ["福建",6,6], ["台湾",7,6], ["海南",3,7], ["澳门",4,7], ["香港",5,7]
+  ];
+  window.atlasTilePositions=positions;
+  const stylesheet = `
+  .atlas-geo{margin:0;width:100%;color:#36483f;isolation:isolate}
+  .atlas-geo-grid{display:grid;position:relative;grid-template-columns:repeat(8,minmax(0,1fr));
+    grid-template-rows:repeat(8,minmax(0,1fr));gap:clamp(2px,.45vw,5px);aspect-ratio:1.85;
+    background-image:radial-gradient(#7e8b7738 .8px,transparent .9px);
+    background-size:14px 14px;padding:4px}
+  .atlas-geo-grid .geo-tile{all:unset;box-sizing:border-box;display:grid;place-items:center;
+    border-radius:4px;border:1px solid #b4bead;background:#e4e8dd;color:#394c40;
+    font-family:inherit;font-size:clamp(12px,1.1vw,16px);line-height:1.15;font-weight:600;
+    cursor:pointer;transition:background .15s,color .15s,border-color .15s;position:relative}
+  .atlas-geo-grid .geo-tile[data-covered]{background:#e9b59b;border-color:#b77856;color:#522d20}
+  .atlas-geo-grid .geo-tile[aria-pressed=true]{background:#943e2f;border-color:#783025;color:#fff}
+  .atlas-geo-grid .geo-tile:hover{border-color:#4c5c4c;box-shadow:inset 0 0 0 1px #4c5c4c}
+  .atlas-geo-grid .geo-tile:focus-visible{outline:3px solid #243f4b;outline-offset:2px;z-index:2}
+  .atlas-geo figcaption{font:inherit;font-size:.8rem;color:#59635c;padding-top:.8rem;
+    display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem}
+  .atlas-geo .geo-key{display:inline-flex;align-items:center;gap:.35rem}
+  .atlas-geo .geo-key:before{content:"";width:.7rem;height:.7rem;border-radius:2px;
+    border:1px solid #b4bead;background:#e4e8dd}
+  .atlas-geo .geo-key.covered:before{background:#e9b59b;border-color:#b77856}
+  .atlas-geo .geo-key.selected:before{background:#943e2f;border-color:#783025}
+  @media(max-width:600px){.atlas-geo-grid{aspect-ratio:1.27}.atlas-geo figcaption{gap:.35rem .65rem}
+    .atlas-geo-grid .geo-tile{font-size:12px;font-weight:500}}
+  @media(prefers-reduced-motion:reduce){.atlas-geo-grid .geo-tile{transition:none}}`;
+
+  function shortName(value) {
+    return String(value).replace(/(壮族自治区|回族自治区|维吾尔自治区|自治区|特别行政区|省|市)$/, "");
+  }
+
+  window.drawMap = function drawMap(container, {counts = {}, active = [], onPick}) {
+    if (!document.getElementById("atlas-geo-style")) {
+      const style = document.createElement("style");
+      style.id = "atlas-geo-style";
+      style.textContent = stylesheet;
+      document.head.append(style);
+    }
+    const totals = new Map((counts instanceof Map ? [...counts] : Object.entries(counts))
+      .map(([name, count]) => [shortName(name), count]));
+    const selected = new Set(Array.from(active, shortName));
+    const focusedProvince = container.contains(document.activeElement)
+      ? document.activeElement.dataset.province : null;
+    const figure = document.createElement("figure");
+    figure.className = "atlas-geo";
+    const grid = document.createElement("div");
+    grid.className = "atlas-geo-grid";
+    grid.setAttribute("role", "group");
+    grid.setAttribute("aria-label", "选择省级地区");
+    for (const [name, column, row] of positions) {
+      const button = document.createElement("button");
+      const total = totals.get(name) || 0;
+      button.type = "button";
+      button.className = "geo-tile";
+      button.dataset.province = name;
+      button.textContent = name;
+      button.style.gridArea = `${row + 1} / ${column + 1}`;
+      button.title = `${name} · 本站已收录 ${total} 条`;
+      button.setAttribute("aria-label", button.title);
+      button.setAttribute("aria-pressed", String(selected.has(name)));
+      if (total) button.dataset.covered = "";
+      button.addEventListener("click", () => onPick(name));
+      grid.append(button);
+    }
+    const caption = document.createElement("figcaption");
+    caption.innerHTML = '<span>省级方格示意图</span><span class="geo-key covered">有收录</span><span class="geo-key">待收录</span><span class="geo-key selected">当前区域</span>';
+    figure.append(grid, caption);
+    container.replaceChildren(figure);
+    if (focusedProvince) {
+      Array.from(grid.children).find(button => button.dataset.province === focusedProvince)?.focus({preventScroll:true});
+    }
+  };
+})();
+</script><script>"use strict";
+const rows = window.catalog;
+const el = id => document.getElementById(id);
+const make = (tag, message, cls) => { const n=document.createElement(tag); n.textContent=message; if(cls)n.className=cls; return n; };
+const short = p => (p||"").replace(/特别行政区|壮族自治区|回族自治区|维吾尔自治区|自治区|省|市/g,"");
+const provinces="北京 天津 上海 重庆 河北 山西 辽宁 吉林 黑龙江 江苏 浙江 安徽 福建 江西 山东 河南 湖北 湖南 广东 海南 四川 贵州 云南 陕西 甘肃 青海 台湾 内蒙古 广西 西藏 宁夏 新疆 香港 澳门".split(" ");
+let view="atlas", province="", city="", current=null;
+const query=el("query");
+function read(key){
+  try{const val=JSON.parse(localStorage.getItem("weizhi."+key)||"[]");return Array.isArray(val)?val.filter(id=>rows.some(r=>r.id===id)):[];}
+  catch{return [];}
+}
+const memory={fav:read("fav"),recent:read("recent")};
+function persist(key){
+  try{localStorage.setItem("weizhi."+key,JSON.stringify(memory[key]));}
+  catch{el("storage").textContent="浏览器存储暂不可用，本次访问仍可使用收藏和记录。";}
+}
+function pick(p,c=""){
+  view="atlas";province=p;city=c;query.value="";render();
+}
+function button(label,fn){
+  const b=make("button",label);b.onclick=fn;return b;
+}
+function area(r){return [...new Set([r.province,r.city,r.district].filter(Boolean))].join(" · ");}
+function searchRows(q){
+  const scope=short(q);
+  if(provinces.includes(scope)&&scope)return rows.filter(r=>short(r.province)===scope);
+  return rows.filter(r=>[r.name,...r.aliases,r.province,r.city,r.district,r.area,area(r).replaceAll(" · ","")].some(v=>v&&v.includes(q)));
+}
+function render(){
+  const q=query.value.trim(), place=provinces.find(p=>q&&short(q)===p);
+  const pool=view==="atlas"?rows:memory[view].map(id=>rows.find(r=>r.id===id));
+  const matches=q?new Set(searchRows(q)):null;
+  const list=pool.filter(r=>(!province||short(r.province)===province)&&(!city||r.city===city)&&(!matches||matches.has(r)));
+  const active=province?[province]:place?[place]:(q||view!=="atlas")?[...new Set(list.map(r=>short(r.province)))]:[];
+  const counts={};for(const r of rows){const p=short(r.province);counts[p]=(counts[p]||0)+1;}
+  window.drawMap(el("map"),{counts,active,onPick:p=>pick(short(p))});
+  el("mapTitle").textContent=city||province||place||(q?"搜索结果分布":"全国总览");
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
+  const title={atlas:"地方技艺与食俗",fav:"我的收藏",recent:"浏览记录"}[view];
+  el("crumb").textContent=["全国",province||place,city].filter(Boolean).join(" / ");
+  el("listTitle").textContent=title;
+  el("summary").textContent=view==="atlas"?(q||province?"当前匹配 "+list.length+" 条":"首批已核实 "+rows.length+" 条 · 持续补录"):"共 "+list.length+" 条 · 仅保存在当前浏览器";
+  const filters=el("filters");filters.replaceChildren();
+  if(view==="atlas"&&(province||place)){
+    const selected=province||place;
+    const cities=[...new Set(rows.filter(r=>short(r.province)===selected).map(r=>r.city).filter(Boolean))];
+    if(cities.length){filters.append(button("全部地区",()=>pick(selected)));for(const c of cities)filters.append(button(c,()=>pick(selected,c)));}
+  }
+  if(view==="recent"&&memory.recent.length)filters.append(button("清空记录",()=>{if(confirm("清空当前浏览器里的浏览记录？")){memory.recent=[];persist("recent");render();}}));
+  const wrap=el("list");wrap.replaceChildren();
+  for(const r of list){const b=button("",()=>show(r));b.className="entry";b.append(make("b",r.name),make("span",area(r)));wrap.append(b);}
+  if(!list.length)wrap.append(make("p",view==="fav"?"打开技艺详情即可收藏。":view==="recent"?"看过的技艺详情会出现在这里。":"当前已核实条目中暂无匹配。本站仍在补录，可换个地名、菜名或技艺名试试。","empty"));
+}
+function show(r){
+  current=r;
+  memory.recent=[r.id,...memory.recent.filter(id=>id!==r.id)].slice(0,50);persist("recent");
+  el("dName").textContent=r.name;const facts=el("facts");facts.replaceChildren();
+  for(const [k,v] of [["关联项目","中餐——中国人关于食物烹饪及享用的知识和实践"],["世界级申报国","中国"],["地方条目地区",area(r)],["国内名录申报地区或单位",r.area],["检索别名",r.aliases.filter(a=>a!==r.name).join("、")]]){if(v)facts.append(make("dt",k),make("dd",v));}
+  const links=el("sources");links.replaceChildren(make("small","核对出处"));
+  for(const [title,url] of r.sources){const a=make("a",title);a.href=url;a.target="_blank";a.rel="noopener";links.append(a);}
+  saveLabel();el("detail").showModal();
+}
+function saveLabel(){const saved=memory.fav.includes(current.id);el("save").textContent=saved?"已收藏 · 取消收藏":"收藏此条目";el("save").setAttribute("aria-pressed",String(saved));}
+el("save").onclick=()=>{const id=current.id;memory.fav=memory.fav.includes(id)?memory.fav.filter(x=>x!==id):[id,...memory.fav];persist("fav");saveLabel();};
+query.oninput=()=>{province="";city="";view="atlas";render();};
+document.querySelectorAll(".examples button").forEach(b=>b.onclick=()=>{query.value=b.textContent;query.oninput();});
+el("reset").onclick=()=>pick("");
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{view=b.dataset.view;province="";city="";query.value="";render();});
+window.atlasChinese ||= {};
+Object.assign(window.atlasChinese, {
+  "52": {
+    "community": "代表性社区：河南省洛阳市；代表性传承人：姚炎立等。",
+    "description": "河南洛阳水席是豫菜的重要代表，因席上以汤菜为主而得名。洛阳真不同饭店的水席先上八道凉菜，再从十六道传统菜中选出十道汤菜，构成热菜的主体。这十六道传统菜分为“四镇桌”“八中件”“四扫尾”，体现了水席以素料仿制荤菜的传统。"
+  },
+  "53": {
+    "community": "代表性社区：北京市西城区；代表性团体：北京仿膳饭庄有限公司。",
+    "description": "北京仿膳饭庄沿用清宫御膳房的方法制作菜肴、点心及其他食品。厨师选用上等原料，采用满族的烧烤技法和汉族的烧、焖、煨等技法，兼收南北饮食之长，形成了品种繁多、风味各异的菜点。"
+  },
+  "54": {
+    "community": "代表性社区：浙江省嘉兴市；代表性团体：浙江五芳斋实业股份有限公司。",
+    "description": "五芳斋粽子的制作共有三十六道工序，包括选料、浸米、煮叶、制馅、折叶、包裹、扎线和煮粽。成品米糯而不烂，味浓而不腻，肉嫩入味，馅料清香，咸甜适口。五芳斋粽子是江南粽子的代表，鲜肉、豆沙、火腿、蛋黄、栗子、枣泥、南湖菱等口味多达数十种。"
+  },
+  "55": {
+    "community": "代表性社区：内蒙古自治区正蓝旗；代表性传承人：陶高等。",
+    "description": "“察干伊德”是传统乳制品的称呼，字面意为“白食”。其基本技法是将鲜奶发酵、分离、缓慢加热，再以不同方法和工序制成奶干、奶酪等三十余种乳品，体现了蒙古族人民在世代游牧生活中积累的经验和创造力。"
+  },
+  "56": {
+    "community": "代表性社区：吉林省延吉市；代表性团体：延吉市友谊有限公司。",
+    "description": "朝鲜族泡菜是传统佐餐菜，包括发酵泡菜、盐渍菜和酱渍菜等。制作时选用大白菜、萝卜等蔬菜及山野菜，加入辣椒、盐、姜、蒜等调料腌制。"
+  },
+  "57": {
+    "community": "代表性社区：安徽省淮南市；代表性团体：淮南市八公山豆制品有限责任公司、安徽八公山豆制品有限公司；代表性传承人：杨舜天等。",
+    "description": "传统豆腐制作有十二道工序，包括精选原料、浸泡、清洗、用紫砂石磨磨浆、分离细砂、煮浆、二次过滤、点卤和成形等。煮浆时掌握火候、点卤时把握力度，以及控制温度和湿度，都是这门技艺的要领。豆腐用途广泛，既可单独成菜，也可用作其他菜肴的配料。当地几乎家家都会制作豆腐，在日常生活、重要节日和仪式中送豆腐、吃豆腐已成为习俗。"
+  },
+  "58": {
+    "community": "代表性社区：山东省泰安市泰山区；代表性团体：泰安市东岳泰山豆腐宴文化研究院。",
+    "description": "泰安一带的居民平日吃豆腐，在重要节日和仪式上也吃豆腐。婚丧嫁娶、乔迁新居、开业庆典等场合都会端上豆腐。吃豆腐寄托着“接福”的吉祥寓意，已融入当地人的日常生活与饮食传统。人们赋予豆腐的象征意义，也体现了当地重礼节、敬礼俗的风尚。"
+  },
+  "59": {
+    "community": "代表性社区：山东省德州市；代表性团体：山东德州扒鸡股份有限公司。",
+    "description": "德州扒鸡以十周龄左右的仔鸡为主料，经宰杀、上色、煨煮等十一道工序，用十六种珍贵配料调味。其制作讲究涂蜜、用植物油炸制以及细火扒制。成品五香味浓，肉嫩脱骨，品质佳，滋味鲜美。"
+  },
+  "60": {
+    "community": "代表性社区：山东省招远市；代表性团体：烟台双塔食品股份有限公司；代表性传承人：郭兰堂等。",
+    "description": "龙口粉丝的传统手工制作分为提粉制淀粉、成丝和晾晒三个阶段，包括烫豆、磨浆、过滤、取粉、打糊、和粉、漏丝、理丝和晒丝等十余道工序，每一步都有严格要求。"
+  },
+  "61": {
+    "community": "代表性社区：云南省蒙自市；代表性传承人：王丽珠等。",
+    "description": "云南蒙自过桥米线由米线、鲜汤和配料三部分组成。米线细而有韧性，直径小于两毫米，煮时不易断。各样配菜和食材下汤的顺序、操作方法都遵循当地传统，其中蕴含文化象征，也寄托着对福祉与兴旺的祝愿。"
+  },
+  "62": {
+    "community": "代表性社区：福建省三明市；代表性团体：三明市沙县区沙县小吃同业公会。",
+    "description": "沙县小吃制作便捷，选料多样。以竹荪、芋头、茶树菇等植物性食材为主，搭配鸡、鸭、牛、羊等肉类。这门技艺承袭了中原的传统烹饪方法，又融入地方风味，形成了独特的做法。"
+  },
+  "63": {
+    "community": "代表性社区：河南省周口市西华县。",
+    "description": "逍遥胡辣汤用牛骨、羊肉和鲫鱼慢火熬制汤底，以二十余种香辛料调味，再加入牛肉、羊肉、面筋、粉条、黄花菜等。成汤滋味丰富，入口滑润辛辣，肉质软嫩、面筋有弹性，汤汁鲜香。"
+  },
+  "64": {
+    "community": "代表性社区：湖南省长沙市；代表性团体：长沙饮食集团长沙火宫殿有限公司。",
+    "description": "火宫殿臭豆腐以白豆腐为主料，先用特制卤水浸泡，使其着色入味，再下油锅炸制。食用时通常配以辣椒和蒜末为主的汤汁。制作分为制卤、制坯、浸泡、油炸、制汤五个环节，共三十余道工序。卤水以鲜冬笋、香菇、浏阳豆豉、紫苏叶等为主要原料，熬煮取汁，加入曲酒，再入池发酵。"
+  },
+  "65": {
+    "community": "代表性社区：广东省广州市；代表性团体：广州市耀华沙河粉村饮食有限公司。",
+    "description": "传统沙河粉以当地出产的晚造稻米为主料。将米用山泉水浸泡、磨浆，把米浆摊薄，蒸成薄片，再切成条。做出的河粉薄而半透明，柔韧爽口，有嚼劲。"
+  },
+  "66": {
+    "community": "代表性社区：广西壮族自治区柳州市。",
+    "description": "制作柳州螺蛳粉时，先熬螺蛳汤，将干榨米粉烫熟，再配上各式佐料。所用食材均取自当地，并经过细选。螺肉肥美鲜甜，米粉用上一年的糙米和当年新收的香米混合磨制。酸笋选用鲜嫩春笋，浸泡后自然发酵，质地软嫩，味道酸爽。炸腐竹、空心菜等十余种配菜让整碗粉更为丰富。制作共涉及近百道工序，关键在于汤底，而熬汤又以炒螺蛳这一步最为要紧。成品兼具酸、辣、鲜、爽、烫的特点。"
+  },
+  "67": {
+    "community": "代表性社区：广西壮族自治区桂林市。",
+    "description": "桂林米粉的制作分为制鲜粉、调卤水、做配料和搭配成碗四个环节，合计一百多道工序，其中制粉和制卤最为关键。制粉选用早籼米、晚籼米和存放了两年的陈米，经浸泡、磨浆、发酵成团，再反复舂捣、压制成米粉。卤水依秘方调制，所用香料有数十种，包括八角、小茴香和桂皮。"
+  },
+  "68": {
+    "community": "代表性社区：贵州省黔东南苗族侗族自治州凯里市。",
+    "description": "凯里酸汤鱼以酸汤和稻田鱼为主料，搭配当地的植物香料与蔬菜，经过制酸汤、处理鱼、准备调料、煮制四个环节，以火锅的方式食用。酸汤分红、白两种。白酸汤用糯米和水煮成米汤，再自然发酵；红酸汤用当地野生番茄和红辣椒装入密闭容器，自然发酵而成。"
+  },
+  "69": {
+    "community": "代表性社区：澳门特别行政区；代表性团体：澳门旅游大学。",
+    "description": "澳门土生葡人美食融合了来自不同地方的香料与食材，擅长焖、烤、焗等烹调方法。代表菜有免治（碎肉杂烩）、葡国鸡、肉末菜肴和非洲鸡等，展现了澳门多元文化交融的饮食特色。"
+  },
+  "70": {
+    "community": "代表性社区：浙江省象山县、岱山县，山东省荣成市、日照市、即墨市（今青岛市即墨区）；代表性团体：山东院夼实业集团有限公司、青岛市即墨区田横岛省级旅游度假区周戈庄村经济合作社；代表性传承人：韩素莲等。",
+    "description": "开洋节和谢洋节是中国沿海渔民世代传承的民俗。渔民出海前举行开洋仪式，祈求航行平安、鱼获丰足；平安归来后庆祝谢洋节，感谢大海的馈赠。两个节日寄托着人船平安、渔业兴旺的共同心愿，也体现了沿海社区与自然和谐相处的智慧。"
+  },
+  "71": {
+    "community": "代表性社区：吉林省前郭尔罗斯蒙古族自治县。",
+    "description": "查干淖尔冬捕习俗，是当地渔民每年冬捕开始前举行的一系列仪式，包括祭湖、祭网、醒网等。这些习俗流传于吉林省前郭尔罗斯蒙古族自治县查干湖及月亮湾周边。查干湖是中国七大淡水湖之一，蒙古语称“查干淖尔”，意为“白色的湖”或“圣湖”。冬捕传统生动地体现了当地的渔猎文化。"
+  },
+  "72": {
+    "community": "代表性社区：广东省珠海市斗门区。",
+    "description": "装泥鱼习俗包括手工编织渔具、用传统方法捕捞以及烹制泥鱼等实践，体现了当地人“靠山吃山、靠海吃海”的生活观念。"
+  },
+  "73": {
+    "community": "代表性社区：江西省万年县；代表性团体：万年县民间民俗文化协会。",
+    "description": "万年稻作习俗是江西万年人在种稻和食米过程中逐渐形成的各种礼仪与风俗，包括民间信仰、岁时节日、饮食习惯、民间艺术、神话传说、农谚和民歌等。秋收时祭“稻祖”，岁时节庆祭土地神，都是其中的重要活动。这些习俗贯穿人生礼仪和日常生活，反映了万年传统社会的面貌与民众的生活。"
+  },
+  "74": {
+    "community": "代表性社区：贵州省道真仡佬族苗族自治县。",
+    "description": "仡佬族三幺台是祭祖、过节、待客等重要民俗活动中的传统饮食礼仪，又叫“十人席”“三道餐”等。“幺台”有“结束、完成”之意。仡佬人认为，隆重的宴席须经茶、酒、饭三道才算圆满。因此三幺台分为茶席、酒席和饭席，其中饭席为正席。每道席间，人们分别唱起仡佬族传统的茶歌、酒歌和饭歌。"
+  },
+  "75": {
+    "community": "代表性社区：江苏省徐州市。",
+    "description": "徐州伏羊食俗是徐州及周边地区从入伏第一天开始举行的一系列饮食活动。三伏是一年中最炎热的时节，人们在此时准备多种羊肉菜肴，邀亲友相聚而食。传统上选用本地山羊，讲究羊肉菜式多样、羊汤浓郁，并用辣椒油、米醋、香菜等调味。这种吃法体现了中医饮食观念中的“以热制热”。"
+  },
+  "76": {
+    "community": "代表性社区：青海省海西蒙古族藏族自治州德令哈市；代表性团体：青海德都蒙古文化发展有限公司。",
+    "description": "德都蒙古全席用于盛大节日、重要聚会、婚礼及招待贵宾。仪式包括诵念经文、致礼辞，并依礼举行三场宴席：以白食宴敬天，以素食宴敬地，以全羊宴祭祖。"
+  }
+});
+// 档案第 52 至 76 项。
+window.atlasChinese ||= {};
+Object.assign(window.atlasChinese, {
+  "27": {
+    "description": "中宁蒿子面在中宁县广为流传，以母传女、婆传媳、长辈教晚辈的方式代代相传。制作分为和面、揉面、醒面、擀面、晾面、叠面、切面、包装八道工序。切面尤其讲究刀工，面条切得细而均匀，约一毫米厚。制面用的蒿子采自半荒漠地带，晒干磨粉，加入碱水和优质小麦粉中。做出的面条色泽金黄，口感筋道爽口。",
+    "community": "代表性社区：宁夏回族自治区中卫市中宁县。"
+  },
+  "28": {
+    "description": "馕的制作遍及新疆各地，在喀什、和田、阿克苏地区，克孜勒苏柯尔克孜自治州，以及吐鲁番、哈密、乌鲁木齐等市尤为盛行。馕以发面为主料，可加入芝麻、洋葱、鸡蛋、清油、牛奶、盐或糖。先在面粉中加入少量盐水和发酵面团，调匀揉透，稍加饧发即可烤制。馕是当地日常饮食中不可或缺的主食，也是新疆传统饮食文化的代表。",
+    "community": "代表性社区：新疆维吾尔自治区。"
+  },
+  "29": {
+    "description": "塔塔尔族传统糕点讲究使用天然原料，注重荤素搭配、主副食相宜。糕点口味多样，可分为带馅糕点、蛋糕饼干以及馕和面包等类型。这门手艺为塔塔尔族传统饮食文化的研究和保护提供了资料，也见证了历史上东西方文化的往来、相互影响和交流。",
+    "community": "代表性社区：新疆维吾尔自治区塔城地区塔城市。代表性团体：伊犁哈萨克自治州塔城地区塔塔尔族文化协会。"
+  },
+  "30": {
+    "description": "周村烧饼是山东周村的地方特产，以薄、酥、香、脆见长。手工操作、原料配方、延展成形和烘烤都是制作成败的关键，其中最见功夫的是“烤”。",
+    "community": "代表性社区：山东省淄博市。代表性团体：山东周村烧饼有限公司。代表性传承人：王春花等。"
+  },
+  "31": {
+    "description": "郭杜林晋式月饼形制古朴，味道醇厚，酥绵爽口，甜而不腻，以“酥绵、利口、甜香、醇和”著称。制饼选料仔细，揉制饼皮和调制馅料各有讲究。“以面作馅”的做法体现了中国北方糕点制作的特点。",
+    "community": "代表性社区：山西省太原市。代表性传承人：赵光晋等。"
+  },
+  "32": {
+    "description": "广式月饼因发源于广东而得名，是中国月饼的重要品种。制作需经过调制饼皮、炒馅、包馅和烘烤等工序。成品皮薄馅足、湿润松软，有咸有甜，入口芳香。",
+    "community": "代表性社区：广东省深圳市。代表性团体：深圳安琪食品有限公司。代表性传承人：梁球胜等。"
+  },
+  "33": {
+    "description": "功德林以素料仿制荤菜见长，选用各种蔬菜及其他天然食材，做出蟹粉、响油鳝丝、糟溜鱼片、糖醋黄鱼等菜肴的形态和风味。菜品选料精细、制作考究，兼顾食用与观赏，让食客在品尝滋味时也能欣赏菜肴的造型。",
+    "community": "代表性社区：上海市。代表性团体：上海功德林素食有限公司。代表性传承人：赵友铭等。"
+  },
+  "34": {
+    "description": "绿柳居传承中国古老的素食烹饪技艺，结合南京的风俗、物产和自然条件制作素菜。厨师细选蔬菜、菌菇、豆制品等原料，用包、叠、绞、揉、捏、卷等手法成形，再运用煎、煸、爆、炒、蒸等数十种烹法制成各式菜肴。",
+    "community": "代表性社区：江苏省南京市。代表性团体：南京金都饮食服务有限公司。"
+  },
+  "35": {
+    "description": "同盛祥牛羊肉泡馍以肉烂汤浓、馍筋而滑、香味醇厚见长。从选料、煮肉、熬汤到下料、调味、烹制成碗，各个环节都讲究分寸，遵循严格标准。牛羊肉泡馍吃来暖胃，长期受到陕西乃至西北地区人们的喜爱。",
+    "community": "代表性社区：陕西省西安市。代表性团体：西安饮食股份有限公司同盛祥饭庄。代表性传承人：乌平等。"
+  },
+  "36": {
+    "description": "金华火腿以色泽鲜明、香气浓郁、滋味醇厚、形态美观著称，是中国腌腊肉制品的代表。早在唐代，金华一带便已有腌制火腿的技艺。至明代，金华火腿成为宫廷贡品，生产广布于金华的东阳、永康等地。",
+    "community": "代表性社区：浙江省金华市。代表性团体：金华火腿行业协会。"
+  },
+  "37": {
+    "description": "宣威火腿以产地宣威市命名，因风味独特，常与浙江金华火腿并称。其外形似琵琶，皮薄肉厚，肥瘦适中，色泽鲜明。瘦肉呈鲜红色或玫瑰色，肥肉呈乳白色。",
+    "community": "代表性社区：云南省宣威市。代表性传承人：管升阔等。"
+  },
+  "38": {
+    "description": "北京全聚德烤鸭店创建于清同治三年。挂炉烤鸭用果木作燃料，在特制炉内以明火烤制。经几代烤鸭师傅传承，逐渐形成规范、完整的制作程序。宰烫、制坯、烤制、片鸭四个环节又分三十一道工序。成品讲究食用健康与安全，风味浓郁，皮脆肉嫩多汁。",
+    "community": "代表性社区：北京市。代表性团体：中国全聚德（集团）股份有限公司。"
+  },
+  "39": {
+    "description": "北京便宜坊创于明永乐十四年，以焖炉烤鸭见长。鸭坯在焖炉中烤制，全程不接触明火，出炉时色呈枣红，鸭皮油亮酥脆，鸭肉洁白鲜嫩。历代烤鸭师傅不断发展这门技艺，形成了独特的焖炉烤法，并在选鸭、制坯、烤制和片鸭各环节讲究专门的技法。",
+    "community": "代表性社区：北京市。代表性团体：北京便宜坊烤鸭集团有限公司。代表性传承人：白永明等。"
+  },
+  "40": {
+    "description": "东来顺涮羊肉将打肉砖、切肉片、腌糖蒜、配调料等技艺结合起来，形成八个特色：选料精、刀工美、调料香、火锅旺、底汤鲜、糖蒜脆、配料细、辅料全。",
+    "community": "代表性社区：北京市。代表性团体：北京东来顺集团有限责任公司。代表性传承人：陈立新等。"
+  },
+  "41": {
+    "description": "鸿宾楼全羊席以羊为主料，依不同部位的质地选用相宜的烹法。其席面结构完整、搭配严谨，遵循传统规矩，又充分运用多种烹饪技艺。整席从羊头开始，以羊尾收束，各道菜依次上桌，次序分明。",
+    "community": "代表性社区：北京市。代表性团体：北京华天饮食控股集团有限公司。"
+  },
+  "42": {
+    "description": "月盛斋牛羊肉制作分酱制和烧制两大类。技艺在宫廷酱肉做法与民间传统的基础上，融入了中医养生理论及相关药材知识。制作选用上好的新鲜原料，尤其讲究调稳汤汁、掌握煨煮火候，并把控整个烹制过程的质量，形成了富有传统文化特色的制作方法。",
+    "community": "代表性社区：北京市。代表性团体：北京月盛斋清真食品有限公司。代表性传承人：满运来等。"
+  },
+  "43": {
+    "description": "北京烤肉以烤肉季的烤羊肉和烤肉宛的烤牛肉为代表。牛、羊肉先切片腌渍，再放在特制的圆形铁制烤具“炙子”上烤制。三百多年来，烤肉宛的烤牛肉一直深受喜爱，与北京民间生活和地方风俗紧密相连，传承至今，成为北京饮食文化和烹饪技艺的重要代表。",
+    "community": "代表性社区：北京市。代表性团体：北京华天饮食控股集团有限公司。代表性传承人：万春生等。"
+  },
+  "44": {
+    "description": "冠云平遥牛肉的传统加工主要包括选料、备料、腌制、卤煮和修整五道工序。这些工序既把控牛肉品质，也形成了平遥牛肉特有的风味和口感。",
+    "community": "代表性社区：山西省平遥县。代表性团体：山西省平遥牛肉集团有限公司。代表性传承人：王天明等。"
+  },
+  "45": {
+    "description": "阿拉善烤全羊选用当地饲养的羯羊，肉质细嫩，少有膻味。燃料选当地的梭梭柴，火力旺而持久，又无异味。整羊配以特制调料，在专用烤炉中烤制，前后经过十余道工序，成品带有鲜明的地方风味和民族特色。",
+    "community": "代表性社区：内蒙古自治区阿拉善盟。代表性团体：内蒙古阿拉善宾馆有限责任公司。代表性传承人：赵铁锁等。"
+  },
+  "46": {
+    "description": "宁夏手抓羊肉通常选用约三十斤（约十五公斤）的带骨羊肉。将肉分割后，在冷水中浸泡三小时以上，再以文火炖煮。成品以鲜、嫩、香为主要特点，脂肪丰润，入口不腥、不膻、不油腻。",
+    "community": "代表性社区：宁夏回族自治区吴忠市。"
+  },
+  "47": {
+    "description": "天福号酱肘子制作技艺始于清乾隆年间。制作的关键在于独特的配方和严格的工艺程序。做出的酱肘子肥而不腻、瘦而不柴，酱香浓厚。",
+    "community": "代表性社区：北京市。代表性团体：北京天福号食品有限公司。"
+  },
+  "48": {
+    "description": "亓氏酱香源肉食酱制技艺始于清道光年间。申报材料记载，其已有一百六十余年历史，传承七代。制作讲究汤汁醇厚、配料精细，选取优质新鲜的原料。品种有酱鸡、酱牛肉、酱猪肉、酱猪蹄和香肠等十余种。",
+    "community": "代表性社区：山东省莱芜市莱城区。代表性团体：山东省亓氏酱香源食品有限公司。代表性传承人：亓飞等。"
+  },
+  "49": {
+    "description": "六味斋创于清乾隆年间。其酱肉讲究火候，肉嫩而不烂，甜味适度，清淡而有味，香而不腻。制作包括选料、切配和炖煮。炖肉时用文火慢煨，让配方中数十味中药材的香味逐渐渗入肉里，成品色香味俱佳，肉质软嫩可口。",
+    "community": "代表性社区：山西省太原市。代表性团体：山西省太原六味斋实业有限公司。"
+  },
+  "50": {
+    "description": "北京都一处创于清乾隆年间，以烧麦见长。烧麦品种丰富，分十个系列、三十余种，有酸、甜、咸、鲜、香、辣等口味。制作讲究捏褶，顶部二十四道褶如裙摆，中间收拢，映衬出细腰。烧麦皮薄透亮，隐约可见馅心，口味鲜香而不腻。",
+    "community": "代表性社区：北京市。代表性团体：北京便宜坊烤鸭集团有限公司。"
+  },
+  "51": {
+    "description": "佛跳墙原名“福寿全”，是坛煨菜的代表。其取料精细，有荤有素共三十余种，荤料包括猪肉、海味，素料包括菌菇、鲜果等。原料先经过十余道初加工工序，再按各自性质和特点依次装入绍兴酒坛，以文火慢煨，至上席时开坛。相传文士在聚春园雅集，即兴吟出“坛启荤香飘四邻，佛闻弃禅跳墙来”，此菜遂改名“佛跳墙”。",
+    "community": "代表性社区：福建省福州市。代表性团体：福州聚春园集团有限公司。代表性传承人：罗世伟等。"
+  }
+});
+window.atlasChinese ||= {};
+Object.assign(window.atlasChinese, {
+  "1": {
+    "description": "中国人的食材与烹饪知识，体现在选料、备料、烹制菜肴和享用食物的一整套实践与传统之中。中餐是中国人生活的重要组成部分，相关知识与实践延续着中国人在历史中形成的自然观和宇宙观。人们珍惜自然馈赠，顺应四时节律，讲究五味调和。这些观念与思维方式贯穿饮食实践，形成了分支众多的技艺体系，以及与之相伴的器具和文化空间。",
+    "community": "代表性团体：中国烹饪协会。"
+  },
+  "2": {
+    "description": "直隶官府菜根植于保定府的民间烹调，逐渐吸收了北京满汉全席等宫廷宴席的做法，也借鉴了山东、江浙、安徽等地的菜肴特色。这套烹饪技艺既保有浓厚的乡土传统，又广采各地之长。选料偏重保定府土产，口味以咸鲜为主，兼备多味。烹调手法多样，可随食材灵活变化，各有所长。",
+    "community": "代表性社区：河北省保定市。代表性团体：保定直隶官府菜研究会。代表性传承人：梁连起等。"
+  },
+  "3": {
+    "description": "孔府菜是孔子后裔在长期日常生活中形成的一种官府菜，成形于19世纪末至20世纪初，承袭了孔子对饮食制作精益求精的理念。它取材广泛、备料精细，烹调技法齐备，尤长于烧、炒、炖、煸、炸、扒等。菜肴以调味细致、清淡鲜美、质地鲜嫩见长，盛装菜品的器皿也十分讲究。",
+    "community": "代表性社区：山东省曲阜市。代表性传承人：彭文瑜等。"
+  },
+  "4": {
+    "description": "辽宁菜简称辽菜，采用辽宁本地的绿色食材和特有的烹调手法，融汇当地民族特点、地域风貌、饮食习惯与烹饪方法。厨师讲究准确掌握火候，善用浓厚的芡汁，使菜肴呈现浓郁、醇厚、芳香、鲜嫩和酥脆等不同风味与口感。",
+    "community": "代表性社区：辽宁省沈阳市。代表性团体：沈阳鹿鸣春饭店有限公司。代表性传承人：刘敬贤等。"
+  },
+  "5": {
+    "description": "上海菜又称本帮菜，指上海本地形成的菜肴。其传统烹饪技艺源于上海老城厢，后流传至全市及周边地区。本帮菜讲究浓油厚酱而本味仍在，质地酥嫩而形状完整，尤以红烧和腌卤类菜肴的制作最能体现地方特色。",
+    "community": "代表性社区：上海市黄浦区。代表性团体：上海老饭店。"
+  },
+  "6": {
+    "description": "徽菜是徽州地区风味菜肴的总称，发源于古徽州府，范围相当于今天安徽的休宁县、黟县、歙县、祁门县、宣城市绩溪县，以及江西省上饶市婺源县。徽菜擅长烧、炖、蒸，常以火腿增香、冰糖提鲜，讲究滋味协调，突出食材本味。",
+    "community": "代表性社区：安徽省。"
+  },
+  "7": {
+    "description": "潮州菜起源于唐代潮州府，由中原、闽南和潮州本地文化交融而成。它重视食材新鲜，偏爱海产，素有海鲜多、素菜多、甜菜多的特点。常用烹调手法逾二十种，涵盖炒、烧、炖、炸、焗、汆、煎、卤等，尤其善制滋味浓郁的卤味。席间讲究一菜配一碟相宜的蘸料，并佐以工夫茶。",
+    "community": "代表性社区：广东省潮州市。"
+  },
+  "8": {
+    "description": "川菜起源于商周，至清末已趋成熟，有记录的菜品超过一千种。它讲究鲜、浓、醇相互调和，善用辣椒的辣与花椒的麻。食材来源广泛，边角余料也可入菜。川菜味道丰富，喜用辛香调料，常见复合味型有27种。常用技法超过50种，长于炒、干煸、粉蒸和腌制，尤其注重旺火快炒。",
+    "community": "代表性社区：四川省。代表性团体：四川旅游学院。"
+  },
+  "9": {
+    "description": "郫县豆瓣是川菜的重要调味品，有“川菜之魂”之称。制作工艺可追溯至明末清初，将辣椒、蚕豆和盐按一定比例配制，依循“晴天晒，雨天盖，白天翻，夜晚露”的十二字口诀。品种有黑豆瓣、金勾豆瓣和香油豆瓣等。",
+    "community": "代表性社区：四川省郫县。代表性团体：成都市郫都区食品工业协会。代表性传承人：雷定成等。"
+  },
+  "10": {
+    "description": "重庆永川豆豉与四川三台的潼川豆豉同属毛霉型豆豉。以大豆为原料，要经过选豆、清洗、浸泡、晾晒、制曲、拌料、装罐和后发酵等十余道工序。大豆在低温或常温下经微生物作用，发酵时间可长达一年。多种酶将大豆蛋白质分解为氨基酸，使成品色泽乌黑发亮，质地滋润，香气浓而滋味鲜美。",
+    "community": "代表性社区：重庆市、四川省三台县。代表性团体：重庆市永川豆豉食品有限公司、四川省三台县的潼川农产品开发有限责任公司。代表性传承人：曾凡玉等。"
+  },
+  "11": {
+    "description": "王致和腐乳沿用毛霉发酵工艺，主要制作红腐乳和青腐乳（臭豆腐），以细、软、鲜、香见长。以大豆为主料，辅以红酒、白酒、白糖和盐，借微生物发酵制成。从原料到成品历时三个多月，须经选豆、洗豆、浸泡、磨浆、浆渣分离、煮浆、点浆、压坯、切块、接种、前期发酵、腌制、装坛和后期发酵等数十道工序。",
+    "community": "代表性社区：北京市海淀区。代表性团体：北京王致和食品有限公司。"
+  },
+  "12": {
+    "description": "北京六必居老酱园约创于明代嘉靖年间，得名于制作时须遵循的六项要求：糯米和稻米要质优量足，制曲要合时，浸泡和蒸煮要洁净，水要上好而清香，陶器要精良，火候要恰当。酱菜以酱香浓郁、鲜甜脆嫩著称。",
+    "community": "代表性团体：北京六必居食品有限公司。代表性传承人：杨银喜等。"
+  },
+  "13": {
+    "description": "涪陵榨菜采用传统的风干脱水法和“三腌”工艺。收购青菜头后，剥皮、穿串、上架风干、下架；第一次加盐腌制后起池压榨，再加盐二腌，再次起池压榨。接着修剪、查筋、整形、分级、洗菜、压出卤水，再拌辅料、后发酵、装坛、封坛口、套竹篓，最后包装。经过这些工序制成的榨菜鲜嫩爽脆。",
+    "community": "代表性社区：重庆市涪陵区。代表性团体：重庆市涪陵辣妹子集团有限公司。代表性传承人：万绍碧等。"
+  },
+  "14": {
+    "description": "龙须拉面的手工制作包括和面、醒面、加拉面剂、折叠揉面、搓条、分剂和抻拉。面条反复抻拉，垂下时如瀑布，最终细如发丝，因细长似龙须而得名，整个制作过程颇具观赏性。刀削面则用特制弧形刀，以45度角削下面片，对面团的水面比例和刀工都有严格要求。削出的面片应中厚边薄、形似柳叶，细、薄、长兼具。",
+    "community": "代表性团体：山西全晋饮食文化有限公司。"
+  },
+  "15": {
+    "description": "抿尖面用豌豆粉和小麦面粉调制。抿尖床的框架中央留有长方形开口，嵌着一块布满整齐小孔的凹板。用抿拐把糊状面团从孔中抿进沸水，是抿尖面形成独特口感的关键。猫耳朵则靠手工捏搓成形：先将面团搓成手指粗的长条，再用右手揪下小块，在左手掌上按搓成猫耳状。煮熟后筋道滑爽。",
+    "community": "代表性社区：山西省。"
+  },
+  "16": {
+    "description": "天津狗不理包子采用半发面包入多汁馅料，工序精细。以温水和面，揉入面肥，采用“一拱肥”的一次发酵法。面团揉好后稍饧，发好即用。面团要求不易吸油、筋道有光泽、软硬适中。包子皮要擀得圆整，大小合宜、薄厚均匀。每个包入约三钱（约15克）馅，捏出的褶须匀称整齐，蒸时精准掌握火候。成品表面光润如凝脂，形似菊花，味鲜而不腻。",
+    "community": "代表性社区：天津市和平区。代表性团体：狗不理集团股份有限公司。"
+  },
+  "17": {
+    "description": "稷山传统面点技艺包括油酥麻花和普通干麻花的制作。全程共十八道工序：培育酵块，加水和接面，按比例分接面，分别用水、油和面，分割面块，反复揉面，均匀揪成面节，给面节抹油，放入缸中静置，搓条上劲，分板打畦，扭成麻花，入锅油炸，添加辅料，出锅沥油，定形摆放，熬制糖汁，最后翻拨整形。",
+    "community": "代表性社区：山西省稷山县。代表性团体：稷山赵氏四味坊传统面点传习中心。"
+  },
+  "18": {
+    "description": "桂发祥十八街麻花源自天津，当地人将其列为“津门三绝”之一。成品香甜酥脆，甜而不腻，久放仍酥。制作要经过选料、备料、和面、制馅、搓白条、压麻条、合条、搓成麻花、油炸出品等二十多道工序。其中熬糖提浆、热油烫酥、用糖粒拌馅和搓面条尤其考验手艺。",
+    "community": "代表性社区：天津市河西区。代表性团体：天津桂发祥十八街麻花食品股份有限公司。代表性传承人：李辉忠等。"
+  },
+  "19": {
+    "description": "这门面点技艺源于上海嘉定南翔镇。上海人说的“小笼馒头”是有馅的包子，与北方方言里通常指无馅面食的“馒头”含义不同。南翔小笼以皮薄、馅大、汤多、味鲜、形美著称，从选料、配方、拌制到揉面、擀皮都有讲究。包制时，每张皮厚1.5毫米、重8克，包入16克肉馅。成品直径约2.5厘米，有18个褶。",
+    "community": "代表性社区：上海市嘉定区。代表性团体：上海南翔老街建设发展有限公司。代表性传承人：李建钢等。"
+  },
+  "20": {
+    "description": "太谷饼产自晋中太谷，在吸收西域糕点制法的基础上发展而来，是山西面点技艺的代表。制作工序复杂，和面、揉面、蘸芝麻、烫烤时的火候各有讲究。除面粉外，还选用白冰糖、小米饴糖、北方胡麻油、蜂蜜，以及小苏打、泡打粉等配料。",
+    "community": "代表性社区：山西省晋中市太谷区。代表性团体：山西鑫炳记食业股份有限公司。"
+  },
+  "21": {
+    "description": "李连贵熏肉大饼结合了烙饼和煮肉两门手艺。肉先放入添有秘制调料的老汤中煨煮，再加以熏制。撇取汤面浮油，与面粉、香料调成油酥，包入面坯中制成饼，再上铛烙熟。大饼卷食熏肉，饼能吸收肉香，肉则带有淡淡的药料香气。熏肉肥而不腻、瘦而不柴；大饼外酥里软，层次分明。",
+    "community": "代表性社区：吉林省四平市。代表性团体：四平李连贵饮食服务股份有限公司。"
+  },
+  "22": {
+    "description": "邵永丰麻饼以优质黑、白芝麻为主，配以面粉、麦芽糖、瓜子、坚果等天然原料，手工制作有上百道工序。主要环节包括备料、揉面调馅、分剂、包馅、双面粘麻和吊炉烘烤。双面粘麻让两面都酥香，吊炉烘烤则使饼呈金黄色，同时留住内部水分，都是这门手艺的特色。在浙江衢州，麻饼既是节庆礼俗中的礼食，也是人们喜爱的日常点心。",
+    "community": "代表性社区：浙江省衢州市柯城区。代表性团体：浙江邵永丰成正食品有限公司。"
+  },
+  "23": {
+    "description": "缙云烧饼的制作分为面团发酵、调馅、做坯、入桶烘烤四个主要阶段。因烤制所用的饼桶得名“桶饼”，是丽水缙云代表性小吃，带有浙南乡土风味。饼皮以当地面粉制作，馅料由缙云菜干和肥瘦相间的猪肉调成。传统饼桶用杉木板围成，中央有直径一尺多、内衬陶土的炉膛，以木炭或竹炭制成的白炭高温烘烤。成品色泽金黄，皮酥里韧，咸香适口。",
+    "community": "代表性社区：浙江省丽水市缙云县。代表性团体：缙云县缙云烧饼协会。"
+  },
+  "24": {
+    "description": "老孙家羊肉泡馍以炖羊肉和掰碎的馍为主要组成部分，流传于西安及周边，与当地回族社区的宗教实践和生活习俗密切相关。制作分五个主要环节，细分九道工序，涉及选肉、骨肉分离、配装料包、慢火熬汤和烙馍。汤中特别讲究以花椒出味。成品肉酥而不散，骨软而不碎，汤呈琥珀色，香味醇厚；手掰的馍烙得松软，带有淡淡的回甜。",
+    "community": "代表性社区：陕西省。代表性团体：西安饮食股份有限公司老孙家饭庄。"
+  },
+  "25": {
+    "description": "西安贾三灌汤包子的制作分为熬汤、调馅、擀皮、成形、蒸制和配蘸料六个环节，共28道工序。历代传承形成了一套完整的知识与技术，包括选料、调香、操作流程、工具制作、技艺规范和烹饪理念。包子以浓郁的牛骨髓汤打底，汤汁藏于嫩馅中。面皮薄如纸而柔韧，咬开时鲜汁涌出，汤香与手揉面皮的微甜交融。",
+    "community": "代表性社区：陕西省。代表性团体：西安贾三清真灌汤包子馆。"
+  },
+  "26": {
+    "description": "兰州牛肉面制作分为制面和熬汤。制面有选料、和面、醒面、溜条和手工拉面五道工序。熬汤选用甘南草原的新鲜牦牛肉或黄牛肉，与草果、干姜、花椒等十余种香料同煮，讲究汤清、肉嫩、面细。成品有“一清二白三红四绿五黄”的特点：汤清，萝卜片白，辣椒油红，蒜苗和香菜绿，手拉面条微黄。",
+    "community": "代表性社区：甘肃省兰州市。"
+  }
+});
+// UNESCO nomination file 02444, Appendix 3, numbered entries.
+const inventory = [{"id":"02444-1","name":"中餐烹饪技艺与食俗","summary":"从选料、配料到烹调和分食，各地实践讲究顺应时节、调和五味，也包括相应的器具与饮食场合。","n":1,"page":2,"regions":["全国"],"english":"Chinese Culinary Techniques and Food Customs","original":"The knowledge of ingredients and cooking among Chinese people is presented through a comprehensive set of practices and traditions related to ingredient selection, preparation, dish cooking, and food consumption. As an important part of Chinese life, the knowledge and practices associated with Chinese cuisine continuously demonstrate the understanding of nature and the universe formed by Chinese people throughout history. These practices embrace the “gifts of nature”, adhere to the “seasonal rhythms”, and emphasize the “Harmony of five flavors”. These practices express related concepts and thinking paradigms, forming a skill system with numerous branches, as well as associated tools and cultural spaces.","community":"representative group: China Cuisine Association."},{"id":"02444-2","name":"直隶官府菜烹饪技艺","summary":"从保定府的民间烹饪发展而来，吸收京城宫廷菜、鲁菜和江浙菜的做法，偏重咸鲜。","n":2,"page":2,"regions":["河北"],"english":"Culinary Techniques of Zhili Official Cuisine","original":"Culinary Techniques of Zhili Official Cuisine is rooted in the folk cooking methods of Baoding Prefecture. Over time, it has absorbed influences from imperial court banquets such as the Manchu Han Imperial Feast in Beijing, as well as regional characteristics of Shandong, Jiangsu-Zhejiang, and Anhui cuisines. This culinary system integrates strong local traditions with a broad inclusiveness of culinary styles from across China. Ingredient selection emphasizes local produce from Baoding Prefecture. In terms of flavor, the cuisine is primarily savory and salty but incorporates a variety of tastes. The cooking techniques are diverse and adaptable, with specific strengths that set them apart.","community":"representative community: Baoding City, Hebei Province; representative group: Zhili Official Cuisine Research Association of Baoding City; representative bearers: Liang Lianqi, among others."},{"id":"02444-3","name":"孔府菜烹饪技艺","summary":"曲阜孔氏家族在日常饮食中逐渐形成这套官府菜，原料广泛，讲究切配和进餐礼仪。","n":3,"page":2,"regions":["山东"],"english":"Culinary Techniques of Confucius Family Cuisine","original":"Confucius family cuisine is a type of official cuisine formed by the descendants of Confucius through long-term practices of everyday life. It emerged in the late 19th and early 20th centuries, adhering to Confucius’s dietary philosophy of “no detail too small in food preparation”. The cuisine uses a wide range of ingredients, emphasizes meticulous preparation, and employs comprehensive culinary techniques, particularly excelling in braising, stir-frying, stewing, slow-sauteing, frying, and grilling. It is well known for its delicate seasoning, light and fresh flavors, tender textures, and emphasis on serving vessels.","community":"representative community: Qufu City, Shandong Province; representative bearers: Peng Wenyu, among others."},{"id":"02444-4","name":"辽菜传统烹饪技艺","summary":"当地食材与各民族饮食习惯共同塑造辽菜。厨师尤其讲究火候，擅长调制浓厚醇香的汤汁。","n":4,"page":3,"regions":["辽宁"],"english":"Traditional Culinary Techniques of Liaoning Cuisine","original":"Liaoning cuisine, or Liao cuisine, is a local culinary style that utilizes green food ingredients and specific culinary techniques from Liaoning. It combines ethnic characteristics, regional features, dietary customs, and cooking methods of the area. The cuisine emphasizes precise heat control and thick sauces, with a rich, mellow, fragrant, tender, and crispy flavor profile.","community":"representative community: Shenyang City, Liaoning Province; representative group: Shenyang Lumingchun Restaurant Co., Ltd.; representative bearers: Liu Jingxian, among others."},{"id":"02444-5","name":"上海本帮菜肴传统烹饪技艺","summary":"起于上海老城厢，逐渐传向周边。本帮菜讲究浓油赤酱，也注重保留原料鲜味与柔嫩口感。","n":5,"page":3,"regions":["上海"],"english":"Traditional Culinary Techniques of Shanghai Cuisine","original":"Shanghai cuisine, or benbang (local) cuisine, refers to indigenous dishes of Shanghai. The local culinary techniques originated in the old urban area of Shanghai and have spread throughout the city and its surrounding regions. The cuisine is characterized by rich, oily sauces without losing flavor, and tender textures without losing shape. The most typical regional techniques are the braising and marinating series.","community":"representative community: Huangpu District, Shanghai Municipality; representative group: Shanghai Laofandian Restaurant."},{"id":"02444-6","name":"徽菜烹饪技艺","summary":"徽菜源自古徽州，其历史地域涉及今天安徽南部及江西婺源。地方物产和生活习惯共同塑造了这一菜系。","n":6,"page":3,"regions":["安徽"],"english":"Culinary Techniques of Anhui Cuisine","original":"Anhui cuisine is the collective term for the culinary styles of the Huizhou region. It originated in the ancient Huizhou Prefecture which included present-day Xiuning County, Yixian County, Shexian County, Qimen County, Jixi County in Xuancheng City in Anhui Province, and Wuyuan County, Shangrao City in Jiangxi Province. The cuisine excels in braising, stewing, and steaming, often using ham for flavor and rock sugar for freshness. The dishes are well-balanced with original flavors stressed.","community":"representative community: Anhui Province."},{"id":"02444-7","name":"潮州菜烹饪技艺","summary":"潮州地近海洋，重视海鲜的新鲜度，也擅长素菜。烹调吸收中原、闽南和潮州本地的饮食传统。","n":7,"page":4,"regions":["广东"],"english":"Culinary Techniques of Chaozhou Cuisine","original":"Chaozhou cuisine originated in the Tang Dynasty in Chaozhou Prefecture as a cuisine, and formed by the fusion of Central Plains, Minnan (South Fujian) culture, and local culture. It features fresh ingredients, with a heavy emphasis on seafood. The cuisine is renowned for its “three abundances”: seafood, vegetarian dishes, and sweet dishes. There are more than twenty culinary techniques, including stir-frying, braising, stewing, deep-frying, baking, blanching, pan-frying, and marinating. It is particularly skilled in preparing marinated dishes with rich flavors, and the dining experience emphasizes pairing each dish with its own dipping sauce, accompanied by Gongfu tea.","community":"representative community: Chaozhou City, Guangdong Province."},{"id":"02444-8","name":"川菜烹饪技艺","summary":"厨师将花椒的麻、辣椒的辣与鲜、浓、醇等滋味搭配，形成多种复合味型。","n":8,"page":4,"regions":["四川"],"english":"Culinary Techniques of Sichuan Cuisine","original":"Sichuan cuisine, originating from the Shang and Zhou dynasties, reached its maturity by the end of the Qing Dynasty, with over 1,000 distinct dishes documented. Sichuan cuisine emphasizes a balance of freshness, richness, and mellowness, skillfully incorporating spiciness and the numbing sensation of Sichuan pepper. It features a wide range of ingredients, making good use of off-cuts and leftovers. The cuisine is known for its rich flavors and a fondness for pungent and aromatic spices, with 27 common complex flavor profiles. It employs a variety of culinary techniques, with over 50 commonly-used methods, excelling in stir-frying, dry-frying, and steaming with rice flour and pickling, particularly emphasizing quick stir-frying over high heat.","community":"representative community: Sichuan Province; representative group: Sichuan Tourism University."},{"id":"02444-9","name":"郫县豆瓣传统制作技艺","summary":"以辣椒、蚕豆和盐按比例配制，借助日晒等工序酿成，是许多川菜的重要调味料。","n":9,"page":4,"regions":["四川"],"english":"Traditional Broad Bean Paste Making Techniques (Traditional Pixian Broad Bean Paste Making Techniques)","original":"Pixian broad bean paste is a crucial seasoning in Sichuan cuisine, known as “the core of Sichuan dishes”. Its production process dates to the late Ming and early Qing dynasties. It is made by blending chili peppers, broad beans, and salt in specific proportions. The preparation follows a twelve-character mantra: “sun-dry on clear days, cover on rainy days, stir during the day, and expose to dew at night”. Its varieties include black broad bean paste, golden broad bean paste, and broad bean paste with sesame oil.","community":"representative community: Pixian County, Sichuan Province; representative group: Food Industry Association of Pidu District, Chengdu City; representative bearers: Lei Dingcheng, among others."},{"id":"02444-10","name":"豆豉酿制技艺（永川豆豉、潼川豆豉）","summary":"重庆永川与四川三台的两种豆豉同属毛霉型，以黄豆为原料，经过选豆、清洗、浸泡、制曲等多道工序。","n":10,"page":5,"regions":["重庆","四川"],"english":"Fermented Soybean Making Techniques (Yongchuan Fermented Soybean Making Techniques, Tongchuan Fermented Soybean Making Techniques)","original":"Both Yongchuan douchi (fermented soybean) from Chongqing Municipality and Tongchuan douchi from Santai County, Sichuan Province, belong to the mucor-fermented douchi. They are made from soybeans through a production process that includes over ten steps such as sorting, washing, soaking, air-drying, distiller’s yeast making, mixing, jar-filling, and post-fermentation. During production, soybeans are fermented for up to a year at low or room temperatures under the action of microorganisms. Proteins in soybeans break down into amino acids under the influence of various enzymes, resulting in douchi which is glossy black, fragrant, moist, and deliciously savory.","community":"representative communities: Chongqing Municipality and Santai County, Sichuan Province; representative groups: Chongqing Yongchuan Douchi Food Co., Ltd. and Tongchuan Agricultural Product Development Co., Ltd. in Santai County, Sichuan Province; representative bearers: Zeng Fanyu, among others."},{"id":"02444-11","name":"王致和腐乳酿造技艺","summary":"以大豆为主要原料，利用毛霉发酵制成红腐乳、青腐乳等，成品讲究细腻、柔软和发酵香味。","n":11,"page":5,"regions":["北京"],"english":"Fermented Tofu Making Techniques (Wang Zhihe Fermented Tofu Making Techniques)","original":"Wangzhihe fermented tofu brand preserving the art of mucor fermentation specificizes in crafting two varieties of fermented bean curd: red fermented bean curd and green fermented bean curd (stinky Tofu). The products are characterized by their “fineness, softness, freshness and aroma”. Using soybeans as the main ingredient and red and white wine, white sugar, and salt as supplementary materials, the bean curd is fermented by microorganisms. The production process is quite complex, involving dozens of steps from raw material to finished product, including soybean selection, cleaning, soaking, grinding, slurry separation, heating the soybean milk, coagulation, pressing, cutting, inoculation, initial fermentation, pickling, filling, and post-fermentation, spanning over three months.","community":"representative community: Haidian District, Beijing Municipality; representative group: Beijing Wangzhihe Food Co., Ltd."},{"id":"02444-12","name":"六必居酱菜制作技艺","summary":"北京六必居的制酱与腌菜传统可追溯到明代。选用米料、制曲等环节各有要求。","n":12,"page":5,"regions":["北京"],"english":"Soy Sauce Pickled Vegetable Making Techniques (Liubiju Soy Sauce Pickled Vegetable Making Techniques)","original":"The Liubiju Ancient Sauce Shop in Beijing was approximately established during the reign of Emperor Jiajing in the Ming Dynasty. It got its name because of the Six Necessities during the production: “The glutinous rice and common rice must be of high quality and complete in quantity. The making of yeast must be done at the proper time. The soaking and cooking processes must be carried out cleanly. The water used must be superb and fragrant. The pottery utensils must be of good quality. And the heat must be well controlled.” The pickled vegetables are always renowned for their rich sauce aroma, as well as their sweet, fresh, crispy, and tender taste.","community":"representative group: Beijing Liubiju Food Co., Ltd.; representative bearers: Yang Yinxi, among others."},{"id":"02444-13","name":"涪陵榨菜传统制作技艺","summary":"青菜头剥皮、穿串、上架风干，随后分次加盐腌制。脱水与腌制共同决定口感。","n":13,"page":6,"regions":["重庆"],"english":"Traditional Zhacai Making Techniques (Traditional Fuling Zhacai Making Techniques)","original":"Fuling Zhacai is produced using traditional wind-drying dehydration methods and a “three-pickling” processing technique. The entire manufacturing process involves multiple complex technical steps, including procurement of raw mustard tubers, peeling, stringing, racking for dehydration, de-racking, first pickling (with salt), pooling and pressing, second pickling (with salt), pooling and pressing again, trimming and sinew inspection, shaping and grading, washing, pressing the pickling liquid, adding supplementary ingredients, post-fermentation, jar filling, sealing the jar mouth, covering with bamboo baskets, and finally, packaging. The resulting product is fresh, tender, and pleasantly crisp.","community":"representative community: Fuling District, Chongqing Municipality; representative group: Chongqing Fuling Spice Girl Group Co., Ltd.; representative bearers: Wan Shaobi, among others."},{"id":"02444-14","name":"龙须拉面和刀削面制作技艺","summary":"龙须面经历和面、醒面、揉面和反复抻拉。制面者把面条逐次拉长拉细，形成垂落如丝的面束。","n":14,"page":6,"regions":["山西"],"english":"Traditional Noodle and Pastry Making Techniques (Longxu Pulled Noodle and Daoxiao Noodle Making Techniques)","original":"The preparation of Longxu pulled noodles involves several steps including dough mixing, resting the dough, adding a stretching agent, folding and kneading, rolling the dough into strips, portioning, and finally hand-pulling the noodles. During the pulling process, the noodles are stretched multiple times, cascading down like a waterfall, until they become as thin as a strand of hair. This delicate and lengthy appearance, resembling a dragon’s whisker, gives the dish its name. The entire process is highly performative and eye-catching. On the other hand, the making of Daoxiao noodles requires a specifically designed curved knife to slice the dough at a 45-degree angle. This technique demands precise control over the dough’s water-to-flour ratio and knife skills. The ideal noodles should be thicker in the middle and thinner on the edges, resembling willow leaves, featuring a fine, thin, and long shape.","community":"representative group: Shanxi Quanjin Dietary Culture Co., Ltd."},{"id":"02444-15","name":"抿尖和猫耳朵制作技艺","summary":"抿尖把豌豆粉与小麦粉调成面糊，用专门的抿床和刮板压入沸水。工具的形状直接影响面条口感。","n":15,"page":7,"regions":["山西"],"english":"Traditional Noodle and Pastry Making Techniques (Minjian Noodle and Mao’erduo Making Techniques)","original":"Minjian Noodles are made from a mixture of pea and wheat flour. Its making involves a specificized tool known as the Minjian bed and a scraping paddle. The process includes spreading a paste-like dough into a pot of boiling water with these tools. The specific texture of Minjian Noodles is attributed to the design of the Minjian bed, which features a grid-like frame with a rectangular opening at the center. This opening is fitted with a concave scraper, dotted with a multitude of neatly arranged small holes. On the other hand, the making techniques of Mao’erduo rely on manual craftsmanship. The technique involves rolling the dough into strips as thick as a finger, then pinching off small pieces with the right hand and pressing them into the shape of a cat’s ear with the palm of the left hand. The resulting pasta, once cooked, boasts a delightful chewiness and a smooth, satisfying taste.","community":"representative community: Shanxi Province."},{"id":"02444-16","name":"天津狗不理包子制作技艺","summary":"包子以半发面皮包入多汁馅心。和面时使用温水，通过揉面、静置等环节控制面皮状态。","n":16,"page":7,"regions":["天津"],"english":"Traditional Noodle and Pastry Making Techniques (Tianjin Goubuli Steamed Bun Making Techniques)","original":"Tianjin Goubuli Steamed Bun Making Techniques refers to the method of making buns with a juicy filling and semi-leavened dough. The process is highly refined. Warm water is used when kneading the dough, and a single-rise method with fat added during kneading is applied. After kneading, the dough is left to rest briefly and then used immediately after fermentation. The finished dough should be resistant to oil absorption, chewy in texture, glossy in appearance, and balanced in firmness and softness. The wrappers should be rolled into even thickness, round shape and proper size. Each bun is filled with approximately three qians (about 15 grams) of stuffing. When wrapping, the pleats must be uniform, neat, and visually pleasing. Steaming requires precise heat control. The finished buns are smooth like curd, shaped like chrysanthemums, and taste rich and savory without being greasy.","community":"representative community: Heping District, Tianjin Municipality; representative group: Goubuli Group Co., Ltd."},{"id":"02444-17","name":"稷山传统面点制作技艺","summary":"制作酥麻花、干麻花等面点，要培育酵头，按比例分面、调配油水，再分剂、成形。","n":17,"page":7,"regions":["山西"],"english":"Traditional Noodle and Pastry Making Techniques (Traditional Jishan Pastry Making Techniques)","original":"The element refers to the making technique of crispy mahua (fried dough twist) and ordinary dry mahua. The production process involves eighteen steps of cultivating a yeast starter, mixing with water and kneading the dough, dividing the dough according to proportion, mixing with water and oil, dividing the dough into pieces, repeatedly kneading, evenly pinching dough sections, oiling the dough sections, storing in a vat, rolling into strips, dividing into boards and creating furrows, twisting into shape, deep-frying in a pot, adding supplementary ingredients, draining oil after removal from the pot, setting and arranging, boiling and preparing sugar syrup, as well as flipping and shaping.","community":"representative community: Jishan County, Shanxi Province; representative group: Zhao’s Siweifang Transmission Center of Traditional Pastry in Jishan County."},{"id":"02444-18","name":"桂发祥十八街麻花制作技艺","summary":"天津传统麻花讲究香甜酥脆，制作时要让不同面条组合成形，成品放置后仍能保持酥感。","n":18,"page":8,"regions":["天津"],"english":"Traditional Noodle and Pastry Making Techniques (Guifaxiang Eighteenth Street Mahua Making Techniques)","original":"Guifaxiang Eighteenth Street Mahua, originally produced in Tianjin, is affectionately hailed by local people as one of the “Three Delicacies of Tianjin”. It is known for its sweet and crispy texture, with sweetness that is not cloying and maintains its crispiness even after prolonged storage. The element is a pasta-making technique that includes more than twenty procedures such as selecting ingredients, preparing ingredients, kneading the dough, making the stuffing, rolling the white dough strips, pressing the dough strips with sesame paste, combining the strips, shaping the fried dough twists, frying, and obtaining the finished products. Among them, techniques such as boiling sugar to extract the syrup, scalding to make the dough crispy with hot oil, mixing the stuffing with sugar grains, and rolling the dough require high technical skills.","community":"representative community: Hexi District, Tianjin Municipality; representative group: Tianjin Guifaxiang Eighteenth Street Mahua Food Co., Ltd.; representative bearers: Li Huizhong, among others."},{"id":"02444-19","name":"南翔小笼馒头制作技艺","summary":"起于上海嘉定南翔。当地所说的小笼馒头是带馅的蒸点，特色在于薄皮包住馅心。","n":19,"page":8,"regions":["上海"],"english":"Traditional Noodle and Pastry Making Techniques (Nanxiang Xiaolongmantou Making Techniques)","original":"Originating from Nanxiang Town in Jiading, Shanghai, this traditional pastry-making technique is colloquially referred to by Shanghainese as “Xiaolongmantou”, which, due to dialectal differences, is not the same as “mantou” known to northerners, but rather a type of filled bun. Xiaolongmantou is celebrated for its thin wrapper, generous filling, abundant broth, fresh taste, and beautiful form. The preparation involves skills in selecting ingredients, formulating recipes, mixing, and even kneading and rolling the dough. Particularly in the wrapping process, each xiaolong wrapper must be 1.5 millimeters thick, weigh 8 grams, and encase 16 grams of meat filling, hence resulting in a finished product with a diameter of 2.5 centimeters, and 18 pleats.","community":"representative community: Jiading District, Shanghai Municipality; representative group: Shanghai Nanxiang Ancient Street Construction and Development Co., Ltd.; representative bearers: Li Jiangang, among others."},{"id":"02444-20","name":"太谷饼制作技艺","summary":"晋中太谷的传统饼食，和面、揉制、蘸芝麻与控制炉火都是决定成品口感的环节。","n":20,"page":9,"regions":["山西"],"english":"Traditional Noodle and Pastry Making Techniques (Taigu Cake Making Techniques)","original":"Taigu Cake Making Techniques is a representative example of Shanxi pastry-making techniques, developed by drawing on the pastry-making methods of the western regions. It is a pastry from Taigu County in Jinzhong City. The making process is complex, involving specific skills in dough mixing, kneading, sesame dipping, and heat control for scalding and baking. The selection of ingredients is specific, not only incorporating flour, but also white rock sugar, millet syrup, northern flaxseed oil, honey, as well as baking soda and baking powder.","community":"representative community: Taigu District, Jinzhong City, Shanxi Province; representative group: Shanxi Xinbingji Food Industrial Co., Ltd."},{"id":"02444-21","name":"李连贵熏肉大饼制作技艺","summary":"肉先用老汤煮制，再经烟熏。制饼时取汤面的油脂与面粉、香料制成油酥，使饼层次分明。","n":21,"page":9,"regions":["吉林"],"english":"Traditional Noodle and Pastry Making Techniques (Li Liangui Smoked Meat Pancake Making Techniques)","original":"Li Liangui Smoked Meat Pancake Making Techniques is a cooking method that combines pancake baking and meat simmering. The meat is simmered and smoked in a master stock enriched with a secret blend of seasonings. Oil skimmed from the stock is mixed with flour and spices to make a flaky dough, which is then shaped into a stuffed pancake and pan-cooked. The smoked meat is wrapped in the pancake, allowing it to absorb the savory flavor of the meat, while the meat itself develops a subtle herbal aroma. The meat is rich but not greasy, and lean yet tender. The pancake is crisp outside, with a soft and layered interior.","community":"representative community: Siping City, Jilin Province; representative group: Siping Liliangui Catering Service Co., Ltd."},{"id":"02444-22","name":"邵永丰麻饼制作技艺","summary":"以黑白芝麻搭配面粉、饴糖及果仁，经备料、和面、制馅等多道手工工序制成。","n":22,"page":9,"regions":["浙江"],"english":"Traditional Noodle and Pastry Making Techniques (Shaoyongfeng Sesame Cake Making Techniques)","original":"Crafted with high-quality black and white sesame seeds as the core ingredient, complemented by flour, maltose, melon seeds, nuts, and other natural additions, Shaoyongfeng Sesame Cake is meticulously handmade through over 100 intricate steps. The process unfolds in distinct stages: ingredient preparation, dough kneading and filling blending, portioning, filling wrapping, double-sided sesame coating, and suspended-oven baking. Among these, the double-sided sesame coating technique, ensuring even nutty crispness, and the suspended-oven baking method, which roasts the cakes to golden perfection while sealing in moisture, stand out among innovations of the craft. In Quzhou, Zhejiang province, these sesame cakes serve both as a ceremonial delicacy for local festivals and rites, and as a beloved everyday snack.","community":"representative community: Kecheng District, Quzhou City, Zhejiang Province; representative group: Zhejiang Shaoyongfeng Chengzheng Food Co., Ltd."},{"id":"02444-23","name":"缙云烧饼制作技艺","summary":"制饼分为发面、制馅、成形和桶炉烘烤四个阶段，当地“桶饼”的叫法就来自这种烤炉。","n":23,"page":10,"regions":["浙江"],"english":"Traditional Noodle and Pastry Making Techniques (Jinyun Sesame Cake Making Techniques)","original":"Jinyun Sesame Cake Making Techniques encompasses four key stages: dough fermentation, filling preparation, cake shaping, and barrel-oven baking. The final product, known as Jinyun Sesame Cake or Barrel Cake due to its baking tool bingtong (barrel oven) is a signature snack of Jinyun County, Lishui City, embodying the rustic flavors of southern Zhejiang. Characterized by a crispy golden crust with a tender, chewy interior, and perfectly balanced seasoning, the cake is made by locally sourced flour for the dough and a savory filling of Jinyun sun-dried vegetables and marbled pork. The traditional oven, constructed from cedar planks, features a central firing chamber over a foot in diameter lined with ceramic clay. The cakes are baked at high temperatures by white charcoal (wood or bamboo charcoal).","community":"representative community: Jinyun County, Lishui City, Zhejiang Province; representative group: Association of Jinyun Sesame Cake in Jinyun."},{"id":"02444-24","name":"老孙家羊肉泡馍制作技艺","summary":"把炖羊肉与掰碎的馍配合烹制。这种吃法在西安及周边流传，也融入当地回族社区的饮食生活。","n":24,"page":10,"regions":["陕西"],"english":"Traditional Noodle and Pastry Making Techniques (Laosunjia Paomo Making Techniques)","original":"Laosunjia Paomo Making Techniques features stewed mutton and paomo (crumbled bread) as the core of the pastry-making process. The culinary tradition has flourished across Xi’an city and its surrounding regions, deeply intertwined with religious practices and cultural customs of Hui community. The making technique of Laosunjia Paomo follows five key stages and nine meticulous steps: meat selection, bone and meat separation, spice sachet assembly, slow-simmered broth cooking, and flatbread baking. Characterized by its signature use of Sichuan pepper in broth infusion, the final product paomo features succulent mutton that remains tender yet cohesive, bones that soften without crumbling, and an amber soup rich with aromatic warmth. The hand-torn flatbread is baked into a pillowy softness with subtle sweetness.","community":"representative community: Shaanxi Province; representative group: Laosunjia Restaurant of Xi’an Catering Co., Ltd."},{"id":"02444-25","name":"西安贾三灌汤包子制作技艺","summary":"从熬汤、拌馅、擀皮到包制、蒸熟、调蘸汁，六个环节又细分为二十八道工序。","n":25,"page":11,"regions":["陕西"],"english":"Traditional Noodle and Pastry Making Techniques (Xi’an Jia San Soup Dumpling Making Techniques)","original":"Xi’an Jia San Soup Dumpling Making Techniques encompasses six key stages: broth simmering, filling preparation, dough rolling, bun shaping, steaming, and sauce preparation, executed through 28 meticulous steps. Over generations, it has developed a comprehensive technical and knowledge system, covering ingredient selection, spice infusion, operation procedure, tool-making, technical rules, and culinary philosophy. The signature buns are celebrated for their delicate broth-filled centers, crafted with a base of rich beef bone marrow broth. The wrappers, thin as parchment yet resilient and supple, encase tender fillings that burst with savory juices. Each bite harmonizes the aromatic depth of the broth with subtle sweetness of the hand-kneaded dough.","community":"representative community: Shaanxi Province; representative group: Xi’an Jiasan Halal Soup Dumpling Restaurant."},{"id":"02444-26","name":"兰州牛肉面制作技艺","summary":"一碗面分别考验拉面和熬汤。面团要和、醒、抻、拉，汤底则选用牛肉等原料慢熬。","n":26,"page":11,"regions":["甘肃"],"english":"Traditional Noodle and Pastry Making Techniques (Lanzhou Beef Noodle Making Techniques)","original":"Lanzhou Beef Noodle Making Techniques is divided into two core processes: noodle preparation and broth simmering. Noodle preparation involves five meticulous steps: ingredient selection, dough mixing, dough resting, dough stretching, and hand-pulling noodles. For the broth, fresh yak or cattle meat from the Gannan Grassland is simmered with over a dozen spices such as tsaoko, dried ginger, and Sichuan pepper. This process embodies the essence of “clear broth, tender meat, and slender noodles”, resulting in a dish featured for its one clarity and four colors of white, red, green, and yellow: a clear broth, white radish slices, vibrant chili oil, green garlic shoots and cilantro, and slightly yellow, hand-pulled noodles.","community":"representative community: Lanzhou City, Gansu Province."},{"id":"02444-27","name":"中宁蒿子面制作技艺","summary":"流传于宁夏中宁，在家庭中常由长辈女性传给晚辈，和面等操作共分八个阶段。","n":27,"page":11,"regions":["宁夏"],"english":"Traditional Noodle and Pastry Making Techniques (Zhongning Haozi Noodle Making Techniques)","original":"Widely practiced in Zhongning County, Zhongning Haozi Noodle Making Techniques has been transmitted through generations via matrilineal traditions: passed down from mothers to daughters, mothers-in-law to daughters-in-law, and elders to the young. The meticulous production process comprises eight distinct stages: dough mixing, kneading, resting, rolling, air-drying, layering, slicing, and packaging. Notably, the slicing technique achieves remarkable precision, with each strand cut to approximately 1 millimeter thick. Distinguished by its regional specificity, Haozi noodles apply wild herbs harvested from semi-desert terrain. These sun-dried plants are ground into powder and blended with alkaline water and premium wheat flour. The finished noodles are characterized by their golden color, springy texture, and refreshing taste.","community":"representative community: Zhongning County, Zhongwei City, Ningxia Hui Autonomous Region."},{"id":"02444-28","name":"馕制作技艺","summary":"新疆多地都有制馕传统，通常用发酵面团，配以芝麻等调料，各地做法有所变化。","n":28,"page":12,"regions":["新疆"],"english":"Traditional Noodle and Pastry Making Techniques (Nang Making Techniques)","original":"Extensively practiced across prefectures and cities in Xinjiang Uygur Autonomous Region, this tradition thrives notably in Kashi, Hetian, and Akesu prefectures, Kezilesu Kirgiz Autonomous Prefecture, Tulufan City, Hami City, and Urumqi City. Nang Making Techniques is mainly made from fermented dough, with seasonings such as sesame seeds, onions, eggs, clear oil, milk, salt, sugar, etc. added as supplements. A small amount of salt water and leavened dough is added to the flour, mixed thoroughly, kneaded until well-incorporated, allowed to rise slightly, and then it is ready to be baked. Nang is an essential component of the local diet and an emblem of Xinjiang’s traditional dietary culture.","community":"representative community: Xinjiang Uygur Autonomous Region."},{"id":"02444-29","name":"塔塔尔族传统糕点制作技艺","summary":"讲究自然食材与荤素、主副食搭配，由此发展出多种口味的糕点。","n":29,"page":12,"regions":["新疆"],"english":"Traditional Noodle and Pastry Making Techniques (Traditional Pastry Making Techniques of Tatar Ethnic Group)","original":"Traditional Pastry Making Techniques of the Tatar Ethnic Group emphasizes the use of natural ingredients, focusing on a balanced combination of meat and vegetarian ingredients, as well as the harmonious integration of staple and supplementary dishes. These techniques yield a rich variety of pastries with diverse flavors, which can be categorized into stuffed pastries, cakes and cookies, as well as nang and bread varieties. The element provides valuable reference materials for the research and safeguarding of the traditional dietary culture of the Tatar ethnic group, serving as a testament to the historical interactions, mutual influences, and cultural exchanges between the East and West.","community":"representative community: Tacheng City, Tacheng Prefecture, Xinjiang Uygur Autonomous Region; representative group: Tatar Cultural Association of Tacheng Prefecture, Yili Kazak Autonomous Prefecture."},{"id":"02444-30","name":"周村烧饼制作技艺","summary":"薄、酥、香、脆来自手工成形与烘烤。面坯的延展、配料及炉火都关系到成品。","n":30,"page":12,"regions":["山东"],"english":"Zhoucun Sesame Pancake Making Techniques","original":"Zhoucun Sesame Pancake, a local specialty of Zhoucun Village in Shandong Province, is renowned for being thin, crispy, fragrant and crunchy. Traditional manual techniques, ingredient formulations, stretching and shaping, and baking are crucial to the success of making Zhoucun Sesame Pancake, with the core of the process revolving around the art of “baking”.","community":"representative community: Zibo City, Shandong Province; representative group: Shandong Zhoucun Sesame Pancake Co., Ltd.; representative bearers: Wang Chunhua, among others."},{"id":"02444-31","name":"郭杜林晋式月饼制作技艺","summary":"晋式月饼讲究外酥内松、甜味适中，选材、和面与调馅影响口感。","n":31,"page":13,"regions":["山西"],"english":"Traditional Mooncake Making Techniques (Guodulin Shanxi-style Mooncake Making Techniques)","original":"Guodulin Shanxi-style mooncake is characterized by their rustic shape, rich flavor, crisp yet tender texture, and sweetness that is not cloying. They are known for their “crisp tenderness, smoothness, sweet fragrance, and mellow harmony”. Ingredients are carefully selected, with specific techniques in dough kneading and filling preparation. The process of “using dough as filling” shows the specific features of northern Chinese pastry-making skills.","community":"representative community: Taiyuan City, Shanxi Province; representative bearers: Zhao Guangjin, among others."},{"id":"02444-32","name":"安琪广式月饼制作技艺","summary":"经制皮、炒馅、包制、烘烤，制成皮薄馅多、质地润软的广式月饼。","n":32,"page":13,"regions":["广东"],"english":"Traditional Mooncake Making Techniques (Anqi Cantonese-Style Mooncake Making Techniques)","original":"Cantonese-style mooncake is a significant variety of Chinese mooncakes, named after their place of origin, Guangdong. It involves multiple processes such as dough preparation, filling cooking, wrapping, and baking. The finished mooncakes feature thin skins and abundant fillings, with moist and soft texture. They are marked by both savory and sweet flavors, offering delicious and aromatic taste.","community":"representative community: Shenzhen City, Guangdong Province; representative group: Shenzhen Anqi Food Co., Ltd.; representative bearers: Liang Qiusheng, among others."},{"id":"02444-33","name":"功德林素食制作技艺","summary":"用蔬菜等素料模拟荤菜的形、味和口感，如素蟹粉、素鳝丝，尤其考验选料和加工。","n":33,"page":13,"regions":["上海"],"english":"Vegetarian Food Making Techniques (Gongdelin Vegetarian Food Making Techniques)","original":"Gongdelin is famous for its vegetarian dishes using various vegetables and other natural ingredients to imitate meat dishes such as Crab Roe Paste, Sizzling Eel Shreds, Fish Fillets with Wine Lees Sauce, and Sweet and Sour Yellow Croaker. These vegetarian dishes are crafted with exquisite ingredients and meticulous preparation, serving both dietary and artistic appreciation purposes, allowing customers to enjoy visual aesthetics while savoring the flavors.","community":"representative community: Shanghai Municipality; representative group: Shanghai Gongdelin Vegetarian Co., Ltd.; representative bearers: Zhao Youming, among others."},{"id":"02444-34","name":"绿柳居素食烹制技艺","summary":"结合南京物产与饮食习惯，选用蔬菜、菌菇及豆制品，延续传统素食烹调方法。","n":34,"page":14,"regions":["江苏"],"english":"Vegetarian Food Making Techniques (Vegetarian Culinary Techniques of Lvliuju)","original":"Vegetarian Culinary Techniques of Lvliuju transmits ancient Chinese vegetarian culinary techniques, integrating the cultural customs, local produce, and natural conditions of the Nanjing region. It is characterized by a meticulous selection of ingredients, utilizing vegetarian materials such as vegetables, fungi, and bean products. Various dishes are made through manual techniques like wrapping, layering, twisting, kneading, pinching, and rolling, and by dozens of cooking methods such as frying, sauté, quick-frying, stir-frying, and steaming.","community":"representative community: Nanjing City, Jiangsu Province; representative group: Nanjing Jindu Catering Service Co., Ltd."},{"id":"02444-35","name":"同盛祥牛羊肉泡馍制作技艺","summary":"讲究肉嫩、汤浓、馍有嚼劲；从选料、煮肉到处理馍块，各步都有要求。","n":35,"page":14,"regions":["陕西"],"english":"Tongshengxiang Beef and Mutton Paomo Making Techniques","original":"Tongshengxiang Beef and Mutton Paomo is renowned for its rich and robust flavors, tender meat, thick broth, chewy and smooth bread, and an alluring aroma, offering a particulary culinary experience. The preparation process is meticulous, adhering to strict standards and precision from selecting ingredients, cooking the meat, simmering the broth, adding seasonings, to flavoring and assembling the dish. Beef and mutton paomo also has the added benefit of warming the stomach, making it a long-standing favorite among the people of Shaanxi Province and the broader northwest region of China.","community":"representative community: Xi’an City, Shaanxi Province; representative group: Tongshengxiang Restaurant of Xi’an Catering Co., Ltd.; representative bearers: Wu Ping, among others."},{"id":"02444-36","name":"金华火腿腌制技艺","summary":"金华地区有悠久的腌腿传统，成品注重肉色、香气、滋味与外形。","n":36,"page":14,"regions":["浙江"],"english":"Ham Making Techniques (Jinhua Ham Curing Techniques)","original":"Jinhua Ham is renowned for its vibrant color, aroma, rich flavor, and appealing appearance. It is considered a representative product among China’s cured and preserved meat products. As early as the Tang Dynasty, curing techniques for ham were already present in the Jinhua region. By the Ming Dynasty, Jinhua Ham had become a tribute item for the imperial court, with its production widely distributed across areas such as Dongyang and Yongkang in Jinhua.","community":"representative community: Jinhua City, Zhejiang Province; representative group: Industry Association of Jinhua Ham."},{"id":"02444-37","name":"宣威火腿制作技艺","summary":"成腿外形似琵琶，皮薄肉厚、肥瘦相间，切面色泽和熟成香气都是辨识特点。","n":37,"page":15,"regions":["云南"],"english":"Ham Making Techniques (Xuanwei Ham Making Techniques)","original":"Xuanwei ham, named after its place of origin, Xuanwei City, is renowned for its specific flavor and is often mentioned alongside Jinhua ham in Zhejiang Province. Its main characteristics include a lute-like shape, thin skin with thick meat, a balanced ratio of lean to fat, and vibrant coloration. The lean meat is a bright red or rosy hue, while the fat is a milky white.","community":"representative community: Xuanwei City, Yunnan Province; representative bearers: Guan Shengkuo, among others."},{"id":"02444-38","name":"全聚德挂炉烤鸭技艺","summary":"全聚德创于清同治三年。厨师用果木明火在特制挂炉中烤鸭，从宰烫、制坯、烤制到片鸭，四个阶段细分为三十一道工序，成鸭皮脆肉嫩。","n":38,"page":15,"regions":["北京"],"english":"Duck Roasting Techniques (Quanjude Open-Hung Roasted Duck Making Techniques)","original":"Beijing Quanjude Roasted Duck Restaurant was established in the third year under the reign of Emperor Tongzhi in the Qing Dynasty. The restaurant’s open-hung roasted duck is cooked over an open flame in a specifically designed oven using fruitwood as fuel. Through the efforts of generations of roast duck chefs, Quanjude’s open-hung roasted duck has developed a standardized and systematic process. This process consists of four main stages, i.e. butchering and scalding, preparing the duck, roasting, and slicing, comprising 31 detailed steps. The resulting roasted duck is rich in flavor, healthy, and safe, characterized by crispy skin and tender succulent meat.","community":"representative community: Beijing Municipality; representative group: China Quanjude (Group) Co., Ltd."},{"id":"02444-39","name":"便宜坊焖炉烤鸭技艺","summary":"便宜坊创于明永乐十四年。鸭坯在焖炉中避开明火烤熟，成品呈枣红色，皮脆、肉白而嫩。","n":39,"page":15,"regions":["北京"],"english":"Duck Roasting Techniques (Bianyifang Closed-Oven Roasted Duck Making Techniques)","original":"Bianyifang in Beijing was founded in the 14th year of the reign of Emperor Yongle in the Ming Dynasty, mainly specificizing in roasted duck in a closed oven. In the process of making duck, without being exposed to the open fire, the finished duck is roasted in a jujube red color with shiny and crispy skin and white tender meat. Bianyifang Closed-Oven Roasted Duck Making Techniques has been continuously developed by generations of roast duck chefs, resulting in distinct culinary features: the specific closed-oven roasting method, the meticulous duck selection and preparation process, and the specificized techniques of roasting and slicing.","community":"representative community: Beijing Municipality; representative group: Beijing Bianyifang Roasted Duck Group Co., Ltd.; representative bearers: Bai Yongming, among others."},{"id":"02444-40","name":"东来顺涮羊肉制作技艺","summary":"从选羊肉、修整成块和切片，到糖蒜、调料、锅火与汤底，共同决定涮食的风味。","n":40,"page":16,"regions":["北京"],"english":"Culinary Techniques of Beef and Mutton (Donglaishun Instant-boiled Mutton Making Techniques)","original":"By integrating multiple techniques such as brick-style mutton preparation, meat slicing, pickled garlic making, and seasoning preparation, Donglaishun Instant-Boiled Mutton has developed eight features: carefully selected ingredients, exquisite knife work, fragrant seasonings, vigorous heat in the hot pot, fresh broth, crisp pickled garlic, finely prepared condiments, and a complete array of supplementary ingredients.","community":"representative community: Beijing Municipality; representative group: Beijing Donglaishun Group Co., Ltd.; representative bearers: Chen Lixin, among others."},{"id":"02444-41","name":"鸿宾楼全羊席制作技艺","summary":"一席以羊为主料，按照不同部位的特性选用不同烹调方法，再安排菜品次序。","n":41,"page":16,"regions":["北京"],"english":"Culinary Techniques of Beef and Mutton (Hongbinlou Whole Sheep Banquet Making Techniques)","original":"Hongbinlou Whole Sheep Banquet Making Techniques uses sheep as the main ingredient, applying techniques tailored to the material, resulting in a complete structure and meticulous arrangement, with a disciplined adherence to traditional methods. Hongbinlou whole sheep banquet employs a rich array of culinary techniques, showing traditional methods to their fullest. The banquet begins with the sheep’s head and concludes with the sheep’s tail, serving dishes in an orderly and systematic sequence.","community":"representative community: Beijing Municipality; representative group: Beijing Huatian Catering Holding Group Co., Ltd."},{"id":"02444-42","name":"月盛斋酱烧牛羊肉制作技艺","summary":"以酱、烧两类工艺为主，融合宫廷制肉和民间做法，重视鲜肉选择及香料搭配。","n":42,"page":16,"regions":["北京"],"english":"Culinary Techniques of Beef and Mutton (Yueshengzhai Beef and Mutton Making Techniques)","original":"Yueshengzhai Beef and Mutton Making Techniques is divided into two main categories of marinating and roasting. Based upon the imperial meat-curing techniques and traditional folk characteristics, it also incorporates the health-preserving theories of traditional Chinese medicine and related medicinal knowledge. Premium fresh ingredients are carefully selected to ensure quality. It places great emphasis on stabilizing and simmering the broth, as well as maintaining strict quality control throughout the entire cooking process, forming a production method rich in traditional cultural characteristics.","community":"representative community: Beijing Municipality; representative group: Beijing Yueshengzhai Halal Food Co., Ltd.; representative bearers: Man Yunlai, among others."},{"id":"02444-43","name":"北京烤肉制作技艺","summary":"烤肉季的羊肉与烤肉宛的牛肉各有特色。牛羊肉切片腌制后，在圆形铁炙子上烤熟。","n":43,"page":17,"regions":["北京"],"english":"Culinary Techniques of Beef and Mutton (Beijing Roasted Meat Making Techniques)","original":"Beijing roasted meat primarily includes roasted mutton from Kaorouji and the roast beef from Kaorouwan. Roasted meat is a dish of typical flavor in Beijing, where sliced beef and mutton are first marinated and then grilled on a specific round iron plate (also known as a “zhizi”). For over three hundred years, the roast beef from Kaorouwan has enjoyed enduring popularity, deeply rooted in the folk culture of Beijing and closely intertwined with local customs. It has been passed down to this day, having become an important representative of culinary culture and techniques in Beijing.","community":"representative community: Beijing Municipality; representative group: Beijing Huatian Catering Holding Group Co., Ltd.; representative bearers: Wan Chunsheng, among others."},{"id":"02444-44","name":"冠云平遥牛肉传统加工技艺","summary":"从选料、修整、腌制到卤煮和整理，五个环节共同形成平遥牛肉的滋味与质地。","n":44,"page":17,"regions":["山西"],"english":"Culinary Techniques of Beef and Mutton (Traditional Processing Techniques of Guanyun Pingyao Beef)","original":"Traditional Processing Techniques of Guanyun Pingyao Beef mainly includes five major technological steps: material selection, preparation, pickling, braising in brine, and trimming. These processes not only ensure the quality of the beef but also endow Pingyao beef with a particular flavor and taste.","community":"representative community: Pingyao County, Shanxi Province; representative group: Shanxi Pingyao Beef Group Co., Ltd.; representative bearers: Wang Tianming, among others."},{"id":"02444-45","name":"烤全羊技艺","summary":"阿拉善选用当地饲养的羊，以梭梭木为燃料，在特制烤炉中整只烤制。","n":45,"page":17,"regions":["内蒙古"],"english":"Culinary Techniques of Beef and Mutton (Whole Lamb Roasting Techniques)","original":"The Alxa roasted whole lamb is prepared by using local-bred wether sheep, known for its fine and tender meat without the muttony taste. The fuel used is the local plant named Saxaul, which provides a strong and enduring flame without any unpleasant odors. The whole lamb is roasted in a specifically designed oven with specific seasonings, undergoing more than a dozen processes before it is finally ready, embodying rich local flavors and ethnic characteristics.","community":"representative community: Alxa League, Inner Mongolia Autonomous Region; representative group: Inner Mongolia Alxa Hotel Co., Ltd.; representative bearers: Zhao Tiesuo, among others."},{"id":"02444-46","name":"宁夏手抓羊肉制作技艺","summary":"选带骨羊肉，切块、浸泡后用慢火炖煮，以突出羊肉本身的鲜嫩。","n":46,"page":18,"regions":["宁夏"],"english":"Culinary Techniques of Beef and Mutton (Ningxia Hand-Served Stewed Mutton Making Techniques)","original":"Ningxia hand-served stewed mutton is typically made with bone-in meat, with each piece weighing around 30 jin (approximately 15 kilograms). After the cut mutton has been soaked in cold water for more than three hours, it is then stewed over a slow fire. Ningxia hand-served stewed mutton is characterized by three major features: freshness, tenderness, and fragrance. It also has the characteristics of being rich in fat but without a fishy smell or muttony smell, while being neither greasy nor cloying.","community":"representative community: Wuzhong City, Ningxia Hui Autonomous Region."},{"id":"02444-47","name":"天福号酱肘子制作技艺","summary":"可追溯至清乾隆年间，配方和加工流程讲究，让肥肉丰润而瘦肉不柴。","n":47,"page":18,"regions":["北京"],"english":"Tianfuhao Sauce-Marinated Trotter Making Techniques","original":"Tianfuhao Sauce-Marinated Trotter Making Techniques originated under the reign of Emperor Qianlong in the Qing Dynasty. The core of Tianfuhao Sauce-Marinated Trotter making techniques lies in the typical formulation and the strict processing procedures, resulting in a product which is rich but not greasy, lean but not dry, exuding a deep, savory aroma.","community":"representative community: Beijing Municipality; representative group: Beijing Tianfuhao Food Co., Ltd."},{"id":"02444-48","name":"亓氏酱香源肉食酱制技艺","summary":"始于清道光年间，酱制时讲究汤底的浓度与香料配伍，工艺在家族中传承。","n":48,"page":18,"regions":["山东"],"english":"Sauce-Marinated Meat Making Techniques (Jiangxiangyuan Sauce-Marinated Meat Making Techniques of the Qi Family)","original":"Jiangxiangyuan Sauce-marinated Meat Making Techniques of the Qi Family originated under the reign of Emperor Daoguang in the Qing Dynasty and boasts a history of over 160 years. So far, it has been passed down for seven generations. The art of its preparation focuses on the robustness of the broth and the meticulous arrangement of ingredients, employing only the finest and freshest produce to guarantee the excellence of the ingredients. Jiangxiangyuan sauce-marinated meat making techniques of the Qi family are diverse, featuring more than a dozen products, including sauce-marinated chicken, beef, pork, pig trotters, and sausage.","community":"representative community: Laicheng District, Laiwu City, Shandong Province; representative group: Shandong Qishi Jiangxiangyuan Food Co., Ltd.; representative bearers: Qi Fei, among others."},{"id":"02444-49","name":"六味斋酱肉传统制作技艺","summary":"经过选材、切配和炖煮，使酱肉熟透而不散，甜、咸与香味相互协调。","n":49,"page":19,"regions":["山西"],"english":"Traditional Liuweizhai Sauce-Marinated Meat Making Techniques","original":"Liuweizhai was established during the reign of Emperor Qianlong in the Qing Dynasty. The sauce-marinated meat of Liuweizhai is perfectly cooked, i.e. tender but not mushy, sweet but not overpowering, mild but not bland, and fragrant without being cloying. Its production process includes selecting ingredients, cutting, and stewing. During the stewing process, the meat is simmered over a gentle flame, allowing dozens of traditional Chinese medicinal ingredients from the recipe to infuse into the meat. The resulting braised meat is not only visually appealing, aromatic, and flavorful, but also soft and delicious.","community":"representative community: Taiyuan City, Shanxi Province; representative group: Taiyuan Liuweizhai Industrial Co., Ltd., Shanxi Province"},{"id":"02444-50","name":"都一处烧麦制作技艺","summary":"北京都一处擅制烧麦，通过不同馅料、调味组合发展出多个系列和数十个品种。","n":50,"page":19,"regions":["北京"],"english":"Duyichu Shaomai Making Techniques","original":"Beijing Duyichu Restaurant, established under the reign of Emperor Qianlong in the Qing Dynasty, specificizes in shaomai, a type of traditional Chinese dumpling. The variety of shaomai is extensive, and the flavors of shaomai are rich and diverse, with more than thirty types of ten series, including sour, sweet, salty, fresh, fragrant, and spicy. The craftsmanship of shaomai is meticulous, with the pleats at the top resembling a skirt of 24 folds, symbolizing a slender waist. The wrapper is thin and translucent, revealing the filling inside, and the taste is fragrant without being greasy.","community":"representative community: Beijing Municipality; representative group: Beijing Bianyifang Roasted Duck Group Co., Ltd."},{"id":"02444-51","name":"聚春园佛跳墙制作技艺","summary":"这道坛煨菜原名“福寿全”，选用猪肉、海产等荤料和素料三十余种，合于一坛煨制。","n":51,"page":19,"regions":["福建"],"english":"Juchunyuan Fotiaoqiang Making Techniques","original":"Fotiaoqiang is a representative jar-stewed dish. Originally known as Fortune and Longevity in Full, the dish is renowned for its meticulous selection of ingredients, with more than 30 types in total, including both meat and vegetarian ingredients. The meat ingredients consist of pork and seafood, while vegetarian ingredients include mushrooms, fresh fruits, etc. During the preparation, the ingredients undergo more than ten initial processing steps before being added into the Shaoxing wine jar in sequence, according to their properties and characteristics. The jar is then gently simmered over low heat until it is finally opened for serving. During a literary gathering at Juchunyuan Restaurant, the attending literati wrote an impromptu verse, which included the lines: “As the aroma drifts across the neighborhood when opening the jar, even the Buddha abandons his meditation and leaps over the wall.” Thus, the dish was later renamed Fotiaoqiang, which literally means Buddha Jumps Over the Wall.","community":"representative community: Fuzhou City, Fujian Province; representative group: Fuzhou Juchunyuan Group Co., Ltd.; representative bearers: Luo Shiwei, among others."},{"id":"02444-52","name":"真不同洛阳水席制作技艺","summary":"水席以汤菜贯穿宴席。真不同按程序先上八道冷菜，随后再上选配的汤菜。","n":52,"page":20,"regions":["河南"],"english":"Zhenbutong Luoyang Water Banquet Making Techniques","original":"The Luoyang Water Banquet of Henan Province is an important representative of Henan cuisine, named for its emphasis on soup-based dishes as the main part of the feast. The Water Banquet of Zhenbutong Restaurant in Luoyang follows the serving of eight cold dishes, and then ten soup-based dishes selected from sixteen traditional options, which are known as “Four Major Dishes”, “Eight Intermediate Dishes”, and “Four Final Dishes”, forming the main part of the banquet’s hot dishes. These dishes reflect the banquet’s tradition of using vegetarian ingredients to mimic meat dishes.","community":"representative community: Luoyang City, Henan Province; representative bearers: Yao Yanli, among others."},{"id":"02444-53","name":"仿膳（清廷御膳）制作技艺","summary":"沿用清宫膳食做法，制作菜肴和点心，结合满族烧烤与汉族焖、炖等技法。","n":53,"page":20,"regions":["北京"],"english":"Fangshan (Imperial Cuisine of the Qing Dynasty) Making Techniques","original":"Beijing Fangshan Restaurant meticulously follows the methods used in the imperial kitchens to prepare dishes, pastries, and other delicacies. Using premium ingredients, it incorporates grilling techniques from the Manchu people and braising and simmering methods from the Han people, blending the finest flavors from both northern and southern culinary traditions to present a rich and diverse selection of dishes.","community":"representative community: Xicheng District, Beijing Municipality; representative group: Beijing Fangshan Restaurant Co., Ltd."},{"id":"02444-54","name":"五芳斋粽子制作技艺","summary":"选料、浸米、煮叶、调馅、包扎和煮粽等共三十六道工序，讲究米糯而不烂。","n":54,"page":21,"regions":["浙江"],"english":"Wufangzhai Zongzi Making Techniques","original":"Wufangzhai Zongzi (sticky rice dumpling) Making Techniques involves 36 steps, including ingredient selection, rice soaking, leaf boiling, filling preparation, leaf shaping, wrapping, tying, and final boiling. The finished zongzi are characterized by their glutinous but not mushy texture, rich but not greasy taste, tender yet flavorful meat, fragrant yet light fillings, as well as well-balanced savory and sweet flavors. Wufangzhai zongzi is a representative style of zongzi in Jiangnan area, with dozens of varieties including fresh pork zongzi, red bean paste zongzi, ham zongzi, salted egg yolk zongzi, chestnut zongzi, Chinese date paste zongzi and South Lake water caltrop zongzi.","community":"representative community: Jiaxing City, Zhejiang Province; representative group: Zhejiang Wufangzhai Industrial Co., Ltd."},{"id":"02444-55","name":"奶制品制作技艺（察干伊德）","summary":"“察干伊德”意为白食。鲜奶经发酵、分离和温和加热，可做成奶干、奶酪等多种乳品。","n":55,"page":21,"regions":["内蒙古"],"english":"Dairy Product Making Techniques (Chaganyide)","original":"Chaganyide (traditional dairy products) literally means “white food”. The basic techniques involve transforming fresh milk through fermentation, separation, and gentle heating, using various methods and procedures to produce a wide range of Chaganyide products, with more than 30 varieties including dried milk curds, cheese, and others, embodying the creativity and wisdom accumulated by Mongol ethnic group through generations of nomadic life.","community":"representative community: Zhenglan Banner, Inner Mongolia Autonomous Region; representative bearers: Tao Gao, among others."},{"id":"02444-56","name":"朝鲜族泡菜制作技艺","summary":"以白菜、萝卜及山野菜等配辣椒、盐、姜、蒜制成佐餐菜，做法包括发酵、盐渍及酱渍。","n":56,"page":21,"regions":["吉林"],"english":"Pickled Vegetable Making Techniques (Pickled Vegetable Making Techniques of Korean Ethnic Group","original":"Pickled vegetables of Korean ethnic group, including fermented pickled vegetables, salted vegetables, and soy sauce-pickled vegetables, are traditional side dishes and are prepared by pickling various vegetables and wild greens, such as Chinese cabbage and radish, with seasonings including chili peppers, salt, ginger, and garlic.","community":"representative community: Yanji City, Jilin Province; representative group: Yanji Friendship Co., Ltd."},{"id":"02444-57","name":"豆腐传统制作技艺（安徽）","summary":"豆子经浸泡、清洗、石磨磨浆、过滤、煮浆、点卤、成形等步骤，火候与凝固过程决定质地。","n":57,"page":21,"regions":["安徽"],"english":"Traditional Tofu Making Techniques","original":"Traditional Tofu Making Techniques involves twelve steps: the careful selection of raw materials, soaking, cleaning, grinding with purple clay millstones, fine sand separation, boiling the soy milk, secondary filtration, brine coagulation, molding, and others. The control of heat during boiling, the strength applied during coagulation, as well as the management of temperature and humidity, all reflect typical skills. Tofu is widely used. It can be served as a dish on its own or used as an ingredient. Almost every home is capable of making tofu, and the practices of gifting and enjoying tofu have become customs in daily life, during important festivals, and on ceremonial occasions.","community":"representative community: Huainan City, Anhui Province; representative groups: Huainan Bagongshan Soybean Products Co., Ltd.; Anhui Bagongshan Soybean Products Co., Ltd.; representative bearers: Yang Shuntian, among others."},{"id":"02444-58","name":"豆腐传统制作技艺（山东）","summary":"泰安人日常吃豆腐，婚丧、乔迁等场合也会备豆腐，饮食习俗中寄托了纳福的寓意。","n":58,"page":22,"regions":["山东"],"english":"Traditional Tofu Making Techniques","original":"In the Tai’an region, local residents have developed the custom of eating tofu in daily life, as well as during important festivals and ceremonies. Tofu is served on various significant occasions such as weddings and funerals, housewarmings, and business openings. The act of eating tofu carries the auspicious meaning of “receiving blessings” and has become an integral part of local daily life and dietary tradition. The symbolic meaning of tofu highlights the local people’s deep appreciation for manners and respect for ritual customs.","community":"representative community: Taishan District, Tai’an City, Shandong Province; representative group: Cultural Research Institute of Dongyue Taishan Tofu Banquet of Tai’an City."},{"id":"02444-59","name":"德州扒鸡制作技艺","summary":"选用仔鸡，经上色、油炸和焖煮等工序，以多种香料调味，形成特有的色泽和香气。","n":59,"page":22,"regions":["山东"],"english":"Dezhou Braised Chicken Making Techniques","original":"Dezhou Braised Chicken is made by using young chickens around ten weeks old as the main ingredient, following an 11-step process that includes slaughtering, coloring, simmering, and other refined techniques, seasoned with sixteen types of precious ingredients, and featuring techniques such as honey glazing, deep-frying in vegetable oil, and meticulous braising. The dish is characterized by its rich five-spice flavor, tender deboned meat, high quality, and delicious taste.","community":"representative community: Dezhou City, Shandong Province; representative group: Shandong Dezhou Braised Chicken Co., Ltd."},{"id":"02444-60","name":"龙口粉丝传统制作技艺","summary":"手工操作分为提取淀粉、制粉成丝、干燥三个阶段，包括磨豆、滤浆、打糊等工序。","n":60,"page":23,"regions":["山东"],"english":"Traditional Longkou Vermicelli Making Techniques","original":"Traditional Longkou Vermicelli Making Techniques consists of three main manual operation stages: starch extraction, vermicelli forming, and vermicelli drying, with more than ten strictly regulated steps, including bean blanching, grinding, straining, starch collecting, paste mixing, starch mixture kneading, vermicelli forming, arranging and sun-drying.","community":"representative community: Zhaoyuan City, Shandong Province; representative group: Yantai Shuangta Food Co., Ltd.; representative bearers: Guo Lantang, among others."},{"id":"02444-61","name":"蒙自过桥米线制作技艺","summary":"米线、鲜汤与配料分别准备，食用时按顺序加入。米线细而有韧性，入汤后不易断。","n":61,"page":23,"regions":["云南"],"english":"Mengzi Guoqiao Rice Noodle Making Techniques","original":"Mengzi Guoqiao Rice Noodles from Yunnan Province consists of three main components: rice noodles, fresh broth, and other ingredients. Rice noodles are fine and chewy, with a diameter of less than 2 millimeters, and do not easily break apart during cooking. The sequence and process of adding side dishes and ingredients follow a carefully observed tradition, embodying cultural symbolism and conveying wishes for blessings and prosperity.","community":"representative community: Mengzi City, Yunnan Province; representative bearers: Wang Lizhu, among others."},{"id":"02444-62","name":"沙县小吃制作技艺","summary":"追求制作方便快捷，广泛搭配竹荪、芋头、茶树菇等植物性食材与禽畜肉类。","n":62,"page":23,"regions":["福建"],"english":"Snack Making Techniques (Shaxian Snack Making Techniques)","original":"Shaxian Snack Making Techniques is characterized by efficient and convenient preparation methods, along with the use of a wide variety of ingredients. Predominantly featuring plant-based elements such as bamboo fungus, taro, and tea tree mushrooms, it is complemented by animal-derived ingredients like chicken, duck, beef, and mutton. This art of cooking not only passes on the traditional culinary techniques of the Central Plains but also incorporates local flavors, creating a specific fusion.","community":"representative community: Sanming City, Fujian Province; representative group: Trade Association of Shaxian Snack of Shaxian District, Sanming City."},{"id":"02444-63","name":"逍遥胡辣汤制作技艺","summary":"以牛骨、羊肉、鲫鱼等慢熬汤底，加多种香辛料及面筋、粉条、黄花菜，汤味浓辣而有层次。","n":63,"page":23,"regions":["河南"],"english":"Snack Making Techniques (Xiaoyao Spicy Soup Making Techniques)","original":"Xiaoyao Spicy Soup is based on a broth slowly simmered with beef bones, mutton, and crucian carp, seasoned with over 20 aromatic spices, and further enriched with beef, mutton, gluten, vermicelli, and daylilies. It offers rich layers of flavor, with a smooth and spicy taste, tender meat, springy gluten as well as savory and delicious broth.","community":"representative community: Xihua County, Zhoukou City, Henan Province."},{"id":"02444-64","name":"火宫殿臭豆腐制作技艺","summary":"白豆腐入特制卤水着色入味，再经油炸，食用时常配辣椒和蒜末调成的汤汁。","n":64,"page":24,"regions":["湖南"],"english":"Snack Making Techniques (Huogongdian Stinky Tofu Making Techniques)","original":"Huogongdian Stinky Tofu is made with white tofu as the main ingredient, which undergoes a process of coloring and flavor infusion in a specifically prepared brine before being deep-fried. It is typically served with soup primarily made from chili peppers and minced garlic. The making techniques involve five main steps and over thirty procedures: brine preparation, forming the bean curd blocks, soaking, deep-frying, and broth preparation. The brine is made with fresh winter bamboo shoots, mushrooms, Liuyang fermented black beans, perilla leaves, etc. as the main ingredients. These ingredients are simmered to extract the liquid, then mixed with Qujiu (fermented liquor) and fermented in a pool.","community":"representative community: Changsha City, Hunan Province; representative group: Changsha Huogongdian Co., Ltd. of Changsha Catering Group."},{"id":"02444-65","name":"传统沙河粉制作技艺","summary":"晚稻米用泉水浸泡、磨浆，摊薄蒸成米片后再切条，成品薄而柔韧。","n":65,"page":24,"regions":["广东"],"english":"Rice Noodle Making Techniques (Traditional Shahe Rice Noodle Making Techniques)","original":"Traditional Shahe Rice Noodle Making Techniques utilizes locally grown late-autumn rice as the primary ingredient. The grains are steeped in spring water, ground into a slurry, spread thinly, and steamed into delicate layers before being sliced into strips. The resulting rice noodles are thin and translucent, pliable yet pleasantly chewy.","community":"representative community: Guangzhou City, Guangdong Province; representative group: Yaohua Shahefen Village Catering Co., Ltd. in Guangzhou City."},{"id":"02444-66","name":"柳州螺蛳粉制作技艺","summary":"用螺蛳熬汤，干榨米粉烫熟后加入汤底和配菜，各部分分别准备，再组合成碗。","n":66,"page":24,"regions":["广西"],"english":"Rice Noodle Making Techniques (Liuzhou Luosifen Making Techniques)","original":"Liuzhou Luosifen Making Techniques involves simmering luosi (river snail) to prepare the broth, blanching dry-pressed rice noodles, and adding various toppings to complete the dish. All ingredients are locally sourced and meticulously selected. The meat of river snails is plump, delicious, sweet, and fresh. The rice noodles are ground from a mixture of last year’s brown rice and newly harvested fragrant rice. The pickled bamboo shoots are made from tender spring bamboo shoots, which are soaked and then naturally fermented, resulting in a soft, tender, sour, and refreshing taste. The dish is further enriched with over a dozen accompaniments, such as crispy fried tofu skin and water spinach. Making Liuzhou Luosifen involves nearly a hundred intricate preparation steps, with the river snail broth serving as the key. The broth’s creation hinges on stir-frying the snails as a critical step, resulting in a flavor profile described as sour, spicy, fresh, refreshing, and piping hot.","community":"representative community: Liuzhou City, Guangxi Zhuang Autonomous Region."},{"id":"02444-67","name":"桂林米粉制作技艺","summary":"分制鲜粉、制卤水、做配料和组合四个环节，细分百余道工序，制粉和调卤尤其重要。","n":67,"page":25,"regions":["广西"],"english":"Rice Noodle Making Techniques (Guilin Rice Noodle Making Techniques)","original":"Guilin Rice Noodle Making Techniques consists of four main steps: fresh noodle production, flavored broth preparation, topping making, and final assembly. The entire process includes over one hundred procedures, with noodle production and broth preparation being the most essential. Early-season indica rice, late-season indica rice, and aged rice stored for two years are selected as raw materials. After soaking, the rice is ground into a slurry, fermented into dough, then repeatedly pounded and pressed into rice noodles. The flavored broth is prepared according to a secret recipe that blends dozens of spices, including star anise, fennel, and cinnamon.","community":"representative community: Guilin City, Guangxi Zhuang Autonomous Region."},{"id":"02444-68","name":"凯里酸汤鱼制作技艺","summary":"以酸汤和稻田鱼为主料，搭配当地香辛植物和蔬菜，经制汤、处理鱼、调味后煮成火锅。","n":68,"page":25,"regions":["贵州"],"english":"Kaili Sour Soup Fish Making Techniques","original":"Kaili Sour Soup Fish Making Techniques uses sour soup and rice field fish as the main ingredients, with native plant-based spices and vegetables as accompaniments. The dish is prepared in the style of a hot pot through four main steps: sour soup preparation, fish processing, seasoning preparation, and boiling. The sour soup is divided into red sour soup and white sour soup. The white sour soup is made by boiling rice soup with glutinous rice and water, and then through natural fermentation. The red sour soup is made from local wild tomatoes and red chili peppers as raw materials in sealed containers, and is formed through natural fermentation.","community":"representative community: Kaili City, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province."},{"id":"02444-69","name":"土生葡人美食烹饪技艺","summary":"澳门土生葡人将不同地区的食材和香料用于焖、烤、焗等做法，代表菜有免治、葡国鸡和非洲鸡。","n":69,"page":26,"regions":["澳门"],"english":"Macanese Gastronomy","original":"Macanese gastronomy incorporates spices and ingredients from various places. It emphasizes methods such as braising, roasting, and baking. Representative dishes include Minchi (minced meat hash), Portuguese-style chicken, minced meat, and African chicken. They exemplify multicultural culinary identity of Macao SAR.","community":"representative community: Macao Special Administrative Region; representative group: Macao University of Tourism."},{"id":"02444-70","name":"渔民开洋、谢洋节","summary":"出海前举行开洋仪式，祈求平安丰收；归来后谢洋，感谢海洋馈赠。档案记载浙江象山、岱山及山东荣成、日照、即墨。","n":70,"page":26,"regions":["浙江","山东"],"english":"Fishermen’s Kaiyang and Xieyang Festivals","original":"Fishermen’s Kaiyang and Xieyang Festivals are time-honored folk traditions in the coastal areas of China. Kaiyang Festival is a ritual held by fishermen before setting sail to pray for safe voyages and abundant catches, while the Xieyang Festival is celebrated upon their safe return to express gratitude for the sea’s bounty. These festivals embody communal aspirations for the safety of fishermen and their vessels, as well as prosperity in fishing. They reflect the wisdom of coastal communities in fostering harmony with nature.","community":"representative communities: Xiangshan County and Daishan County in Zhejiang Province, Rongcheng City, Rizhao City, and Jimo City in Shandong Province; representative groups: Shandong Yuankuang Industrial Group Co., Ltd., Zhougezhuang Village Economic Cooperative of Tianheng Island Provincial Tourist Resort in Jimo District in Qingdao City; representative bearers: Han Sulian, among others."},{"id":"02444-71","name":"查干淖尔冬捕习俗","summary":"查干湖一带在冬季捕鱼前举行祭湖、醒网等仪式，与当地渔民的生产周期相连。","n":71,"page":26,"regions":["吉林"],"english":"Chagannao’er Winter Fishing Customs","original":"Chagannao’er Winter Fishing Customs refers to the ceremonial activities held by local fishermen before the annual winter fishing season, including offerings to the lake and rituals such as net consecration and awakening. These customs are practiced in the areas surrounding Chagan Lake and Moon Bay in Qianguo’erluosi Mongol Autonomous County, Jilin Province. Chagan Lake, one of seven major freshwater lakes in China, is known in Mongolian language as Chagannao’er, meaning “white lake” or “sacred lake”. The winter fishing tradition is a vivid expression of the region’s fishing and hunting culture.","community":"representative community: Qianguo’erluosi Mongol Autonomous County, Jilin Province."},{"id":"02444-72","name":"装泥鱼习俗","summary":"沿海居民把编织渔具、捕捉泥鱼和烹饪结合起来，体现因地取食的生活经验。","n":72,"page":27,"regions":["广东"],"english":"Mudfish Trapping Customs","original":"Mudfish Trapping Customs contains practices such as traditional handicraft weaving, traditional fishing operations, and food cooking techniques, presenting the local people’s life philosophy of “Live off the mountain when live by the mountain, live off the sea when live by the sea.”","community":"representative community: Doumen District, Zhuhai City, Guangdong Province."},{"id":"02444-73","name":"稻作习俗","summary":"江西万年围绕种稻、食米形成一系列仪式和习俗，连接农事生产与日常饮食。","n":73,"page":27,"regions":["江西"],"english":"Rice Cultivation Customs","original":"Rice Cultivation Customs in Wannian County is a rich and diverse set of rituals and customs developed in the process of rice planting and consumption by local people in Wannian County, Jiangxi Province. This tradition encompasses a wide range of practices, including spiritual beliefs, seasonal festivals, dietary customs, folk arts, myths, legends, agricultural proverbs, and folk songs. Key expressions of the tradition include ceremonies to honor the “Rice Ancestor” during the autumn harvest and rituals to pay tribute to the local earth god during seasonal festivals. These practices are deeply embedded both in rites of passage and daily life, offering a comprehensive reflection of traditional society and the life of people in Wannian.","community":"representative community: Wannian County, Jiangxi Province; representative group: Folk Culture Association of Wannian County."},{"id":"02444-74","name":"仡佬族三幺台习俗","summary":"通过有次序的宴席接待宾客，是仡佬族在重要场合表达礼仪的饮食实践。","n":74,"page":27,"regions":["贵州"],"english":"Sanyaotai Customs of Gelao Ethnic Group","original":"Sanyaotai Customs of the Gelao Ethnic Group is an essential traditional ceremonial food practice observed during ancestor worship, festivals, hospitality, and other important folk activities. Known by various names such as Ten-Person Feast or Three-Course Meal. The term “yaotai” means “completion”. The Gelao people believe that a grand banquet is only considered complete after proceeding through three stages: tea, wine, and meal. As such, Sanyaotai consists of a tea banquet, a wine banquet, and a meal banquet (the main feast). During the banquet, traditional Gelao tea songs, wine songs, and meal songs are performed to accompany each stage.","community":"representative community: Daozhen Gelao and Miao Autonomous County, Guizhou Province."},{"id":"02444-75","name":"徐州伏羊食俗","summary":"徐州人在伏天相聚食羊，当地围绕夏季食羊形成了一系列饮食习俗。","n":75,"page":28,"regions":["江苏"],"english":"Xuzhou Customs of Eating Mutton in Summer","original":"Xuzhou Customs of Eating Mutton in Summer is a series of customs observed by locals in Xuzhou and neighboring regions, beginning on the first day of the Futian (the hottest period of the year according to the Chinese lunar calendar). During this time, people prepare a variety of mutton-based dishes and invite friends and family to feast together. The tradition features local goat meat, with a focus on diverse dishes and rich mutton broth, skillfully seasoned with ingredients like chili oil, rice vinegar, and coriander. This practice embodies the concept of using heat to combat heat (a dietary philosophy rooted in traditional Chinese medicine).","community":"representative community: Xuzhou City, Jiangsu Province."},{"id":"02444-76","name":"德都蒙古全席","summary":"用于节庆、婚礼和迎接贵客，宴中有诵词、敬献等礼仪，并有白食、祭天和全羊等宴席安排。","n":76,"page":28,"regions":["青海"],"english":"Dedu Mongol Feast","original":"The Dedu Mongol Feast is held during grand festivals, important gatherings, weddings, and to honor distinguished guests. The ritual also includes recitations of sacred texts and ceremonial speeches, and the holding of these three banquets of the grand ceremony, namely the white food banquet for worshiping Heaven, the vegetarian banquet for honoring the Earth, and the whole sheep banquet for paying tribute to ancestors.","community":"representative community: Delingha City, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province; representative group: Qinghai Dedu Mongol Culture Development Co., Ltd."}];
+
+// 分享图按档案条目编号取数，公开版采用访问者打开的站点地址。
+function mergedBackup(data,saved,validIds){
+ if(data?.format!=="ich-cuisine-02444"||![1,2].includes(data.version))throw Error("请选择本网站导出的备份文件。");
+ const merged={};
+ for(const key of ["checked","fav"]){
+  const items=data.records?.[key];
+  if(!Array.isArray(items)||!items.every(id=>validIds.has(id)))throw Error("备份包含无法识别的档案编号，尚未导入。");
+  merged[key]=[...new Set([...saved[key],...items])];
+ }
+ return merged;
+}
+function installBackup(){
+ const section=make("details","","notes");
+ const title=make("summary","个人记录与备份");
+ const hint=make("p","换设备或清理网站数据前，可以导出打卡和收藏。在新浏览器导入后，两份清单会分别合并去重。最近 50 条浏览记录仅保存在当前浏览器。");
+ const message=make("p","");message.setAttribute("role","status");
+ const chooser=document.createElement("input");chooser.type="file";chooser.accept=".json,application/json";chooser.hidden=true;
+ const keys=["checked","fav"];
+ const download=button("导出备份",()=>{
+  const records=Object.fromEntries(keys.map(k=>[k,[...memory[k]]]));
+  const blob=new Blob([JSON.stringify({format:"ich-cuisine-02444",version:2,records},null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob),link=document.createElement("a");
+  link.href=url;link.download="非遗中餐名录地图-个人记录.json";document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+ });
+ const upload=button("导入备份",()=>chooser.click());
+ chooser.onchange=async()=>{
+  const file=chooser.files[0];if(!file)return;
+  try{
+   if(file.size>100000)throw Error("文件过大，请选择本网站导出的 JSON 备份。");
+   const data=JSON.parse(await file.text()), valid=new Set(inventory.map(r=>r.id));
+   const combined=mergedBackup(data,memory,valid);
+   const before=keys.map(k=>localStorage.getItem("weizhi."+k));
+   let applied=0;
+   try{
+    for(const key of keys){localStorage.setItem("weizhi."+key,JSON.stringify(combined[key]));applied++}
+   }catch{
+    for(let i=0;i<applied;i++){const k="weizhi."+keys[i];if(before[i]===null)localStorage.removeItem(k);else localStorage.setItem(k,before[i])}
+    throw Error("浏览器未能保存备份，请检查网站存储权限。");
+   }
+   Object.assign(memory,combined);render();
+   message.textContent=`已成功导入打卡${data.records.checked.length}条和收藏${data.records.fav.length}条；已合并去重。`;
+  }catch(e){message.textContent=e instanceof SyntaxError?"无法读取该文件，请选择 JSON 备份。":e.message}
+  finally{chooser.value=""}
+ };
+ for(const b of [download,upload])b.className="atlas-share-trigger";
+ section.append(title,hint,download,upload,chooser,message);
+ document.querySelector("main .usage-note")?.before(section);
+}
+function installSharing() {
+ const siteName = "非遗中餐名录地图";
+ const shareDialog = document.createElement("dialog");
+ shareDialog.className = "atlas-share";
+ shareDialog.setAttribute("aria-label","分享");
+ const title = document.createElement("h2");
+ const image = document.createElement("img");
+ image.alt = "分享图片预览";
+ const address = document.createElement("p");
+ const actions = document.createElement("div");
+ const status = document.createElement("p");
+ status.setAttribute("role","status");
+ const shareHead=document.createElement("header");shareHead.className="share-head";
+ const dismiss=action("×",()=>shareDialog.close());dismiss.className="share-dismiss";dismiss.setAttribute("aria-label","关闭分享");
+ shareHead.append(title,dismiss);shareDialog.append(shareHead,image,address,actions,status);
+ document.body.append(shareDialog);
+ const style = document.createElement("style");
+ style.textContent = ".atlas-share{box-sizing:border-box;width:min(450px,94vw);max-height:90vh;overflow:auto;padding:22px;background:#faf9f2;color:#264635;border:1px solid #c5cfbf;border-radius:12px}.atlas-share::backdrop{background:#23382f88}.atlas-share h2{margin:0 0 12px}.atlas-share img{display:block;width:100%;max-height:44vh;object-fit:contain;background:#e9ecdf}.atlas-share p{overflow-wrap:anywhere;font-size:14px}.atlas-share div{display:flex;gap:8px;flex-wrap:wrap}.atlas-share button,.atlas-share a,.atlas-share-trigger{font:inherit;cursor:pointer;border:1px solid #aebcac;border-radius:6px;background:#f6f6eb;color:#25523f;padding:6px 12px;text-decoration:none}.atlas-share-trigger{font-size:14px;margin:4px}";
+ style.textContent+=`
+ nav[aria-label="主导航"]{display:flex;align-items:center;gap:clamp(4px,.8vw,14px);flex-wrap:wrap}
+ nav[aria-label="主导航"]>button{margin:0;padding:8px 12px;line-height:1.45;font-size:1rem;white-space:nowrap}
+ .atlas-share .share-head{position:static;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 0 12px;background:transparent;border:0}
+ .atlas-share .share-head h2{margin:0}.atlas-share button.share-dismiss{border:0;background:transparent;font-size:26px;line-height:1;padding:7px}
+ #detail #facts{grid-template-columns:max-content minmax(0,1fr)}#detail #facts dt{white-space:nowrap}
+ #detail #save,#detail #save+button{font:inherit;font-size:1rem;line-height:1.4}
+ #filters .atlas-place-tags{display:grid;gap:6px}#filters .atlas-place-tags div{display:flex;gap:5px;flex-wrap:wrap}
+ #filters .atlas-place-tags button{margin:0;border-radius:5px;background:#eeefe5;color:#354a39;padding:5px 10px}
+ #filters .atlas-place-tags .subdistrict{border-left:2px solid #bcc7b8;padding-left:10px}
+ #filters .atlas-place-tags .subdistrict button{font-size:.84em;padding:3px 8px}
+ #filters .atlas-place-tags button[aria-pressed=true]{background:#315c45;color:white}
+ .usage-note{text-align:right;color:#627061;font-size:.85rem;line-height:1.55}
+ @media(max-width:520px){#detail #facts{grid-template-columns:minmax(0,1fr)}#detail #facts dd{margin-bottom:.6em}nav[aria-label="主导航"]>button{padding:6px;font-size:.9rem}}
+ `;
+ document.head.append(style);
+ const note=make("p","遇到显示异常，可以刷新页面。欢迎反馈问题或建议。","usage-note");
+ const repositoryLink=make("a","GitHub 仓库 ↗");
+ repositoryLink.href="https://github.com/02willow/chinese-cuisine-heritage-map";
+ repositoryLink.target="_blank";
+ repositoryLink.rel="noopener noreferrer";
+ const rights=make("p","原创声明｜分享、引用或借鉴请注明站名与网址。全文转载、改编发布或商用本站原创内容，请先征得作者同意。第三方资料请遵循原出处要求。","usage-note");
+ rights.append("　",repositoryLink);
+ document.querySelector("main").append(note,rights);
+ installBackup();
+ let objectURL = "", generation = 0;
+ shareDialog.addEventListener("close",()=>{generation++;if(objectURL)URL.revokeObjectURL(objectURL);objectURL="";image.removeAttribute("src")});
+ const publicURL = /^https?:$/.test(location.protocol) && !/^(localhost|127\.|0\.0\.0\.0|\[::1\]|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/i.test(location.hostname) ? location.origin+location.pathname : "";
+ const mapTiles=window.atlasTilePositions;
+ function wrap(ctx,str,width) {
+  const lines=[];let line="";
+  for(const c of str){if(line&&ctx.measureText(line+c).width>width){lines.push(line);line=""}line+=c}
+  if(line)lines.push(line);return lines;
+ }
+ function drawPoster(kind,records) {
+  const canvas=document.createElement("canvas");canvas.width=900;
+  const c=canvas.getContext("2d");
+  c.font="26px sans-serif";
+  const names=kind==="site"?[]:records.flatMap(r=>wrap(c,r.name+" · "+r.regions.join("、"),790));
+  c.font="20px sans-serif";
+  const footer=wrap(c,publicURL||"本地预览版 · 暂无公开网址",790);
+  canvas.height=705+names.length*40+footer.length*30;
+  c.fillStyle="#f9f7ee";c.fillRect(0,0,900,canvas.height);
+  c.fillStyle="#92503a";c.fillRect(48,45,6,36);
+  c.font="24px sans-serif";c.fillText("世界级非遗 · 2026 年「中餐」申遗档案",68,73);
+  c.fillStyle="#214c3a";c.font="bold 54px serif";c.fillText(siteName,48,159);
+  const selected=new Set(records.flatMap(r=>r.regions));
+  c.font="26px sans-serif";
+  c.fillText(kind==="site"?"探索全国 "+inventory.length+" 条档案":(kind==="fav"?"我的收藏":"我的打卡地图")+" · "+records.length+" 条",50,220);
+  mapTiles.forEach(([name,x,y])=>{
+   if(name==="·")return;
+   const left=48+x*102,top=265+y*43;
+   c.fillStyle=selected.has(name)?"#924632":"#e4e9da";c.fillRect(left,top,84,38);
+   c.fillStyle=selected.has(name)?"#fffbea":"#546354";c.font="21px sans-serif";c.textAlign="center";c.fillText(name,left+42,top+26);
+  });
+  c.textAlign="left";c.font="26px sans-serif";c.fillStyle="#283f33";
+  names.forEach((name,index)=>c.fillText(name,50,650+index*40));
+  let y=canvas.height-34-(footer.length-1)*30;
+  c.fillStyle="#416450";c.font="20px sans-serif";for(const line of footer){c.fillText(line,50,y);y+=30}
+  return canvas;
+ }
+ function action(label,fn){const b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=e=>{e.stopPropagation();fn()};return b}
+ function open(kind){
+  if(shareDialog.open)return;
+  const records=kind==="site"?inventory:(memory[kind]||[]).map(id=>inventory.find(r=>r.id===id)).filter(Boolean);
+  const label=kind==="site"?"分享该网站":kind==="fav"?"分享我的收藏":"分享我的打卡";
+  const ticket=++generation;
+  title.textContent=label;address.textContent=publicURL||"本地版可保存图片。网站公开后，图片会显示网址。";status.textContent="";
+  actions.replaceChildren();
+  shareDialog.showModal();
+  const canvas=drawPoster(kind,records);
+  canvas.toBlob(blob=>{
+   if(ticket!==generation||!shareDialog.open)return;
+   if(!blob){status.textContent="图片生成失败，请重新打开。";return}
+   objectURL=URL.createObjectURL(blob);image.src=objectURL;
+   const filename=siteName+"-"+label+".png";
+   const save=document.createElement("a");save.href=objectURL;save.download=filename;save.textContent="保存图片";actions.prepend(save);
+   const file=new File([blob],filename,{type:"image/png"});
+   if(navigator.canShare?.({files:[file]}))actions.prepend(action("分享图片",async()=>{
+    try{await navigator.share({files:[file],title:siteName})}catch(e){if(e.name!=="AbortError")status.textContent="请保存图片后发送。"}
+   }));
+   if(kind==="site"&&publicURL){
+    actions.prepend(action("复制网址",async()=>{try{await navigator.clipboard.writeText(publicURL);status.textContent="网址已复制。"}catch{status.textContent="可选中上方网址复制。"}}));
+    if(navigator.share)actions.prepend(action("分享链接",async()=>{try{await navigator.share({title:siteName,url:publicURL})}catch(e){if(e.name!=="AbortError")status.textContent="可复制网址分享。"}}));
+   }
+  },"image/png");
+ }
+ const nav=document.querySelector("nav")||document.querySelector("header");
+ if(nav){const site=action("分享该网站",()=>open("site"));site.className="atlas-share-trigger";nav.append(site)}
+ const sync = ()=>{
+  const heading=["fav","checked"].includes(view)?el("listTitle"):null;
+  const current=document.getElementById("personal-poster");
+  if(!heading){current?.remove();return}
+  if(current&&current.previousElementSibling===heading)return;
+  current?.remove();
+  const personal=action("分享清单图片",()=>open(heading.textContent.trim()==="我的收藏"?"fav":"checked"));
+  personal.id="personal-poster";personal.className="atlas-share-trigger";heading.after(personal);
+ };
+ sync();
+ new MutationObserver(sync).observe(document.body,{childList:true,subtree:true});
+}
+function refreshAtlasCopy(){
+ const input=document.querySelector('input[type=search],input[placeholder*="省市"]');
+ const oldExamples=["福建","佛跳墙","沙县小吃"];
+ const examples=["北京","烤鸭","挂炉"];
+ const buttons=[...document.querySelectorAll("button")];
+ if(input)oldExamples.forEach((word,i)=>{
+  const old=buttons.find(b=>b.textContent.trim()===word&&(b.parentElement.textContent.includes("试着搜")||b.parentElement.parentElement?.textContent.includes("试着搜")));
+  if(!old)return;
+  const b=old.cloneNode(false);b.textContent=examples[i];b.setAttribute("aria-label",["按省市搜索","按菜名搜索","按技艺搜索"][i]+examples[i]);old.replaceWith(b);
+  b.onclick=()=>{input.value=examples[i];input.dispatchEvent(new Event("input",{bubbles:true}));input.dispatchEvent(new KeyboardEvent("keydown",{key:"Enter",bubbles:true}));input.focus()};
+ });
+ const source=[...document.querySelectorAll("details")].find(d=>d.querySelector("summary")?.textContent.includes("收录范围"));
+ if(source){
+   const summary=source.querySelector("summary");source.replaceChildren(summary);
+   const p=document.createElement("p");p.textContent="2026 年 12 月 1 日，「中餐——中国人关于食物烹饪及享用的知识和实践」在厦门列入联合国教科文组织人类非物质文化遗产代表作名录。";
+   const note=document.createElement("p");note.textContent="本地图按 UNESCO 申报档案 02444 的 ICH inventory 附件（70212）第 2–28 页整理，共 "+inventory.length+" 个编号条目。一个条目可涉及多地。省级范围按档案的地理分布字段整理，市县按代表性社区及条目明确记载的实践地点归类，旧地名对应到现行区划。仅明确到省级的条目保留在该层。简介和全文译自各条 Description，各卡片注明条目编号及起始页。";source.append(p,note);
+ }
+ const update=(root)=>{
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+  while(n=walker.nextNode()){
+   if(n.parentElement?.closest("script,style"))continue;
+   const s=n.data.replace(/世界级非遗专题\s*·\s*2026\s*年\s*[“「]中餐[”」]\s*申遗档案/g,"世界级非遗 · 2026 年「中餐」申遗档案").replace(/世界级专题\s*·/g,"世界级 ·").replace(/标记已打卡/g,"标记打卡");
+   if(s!==n.data)n.data=s;
+  }
+ };
+ update(document.body);
+ const observer=new MutationObserver(changes=>{for(const change of changes)for(const node of change.addedNodes){if(node.nodeType===1)update(node);else if(node.nodeType===3&&node.parentElement)update(node.parentElement)}});
+ observer.observe(document.body,{childList:true,subtree:true});
+ const save=document.getElementById("save");
+ if(save){const reflect=()=>{const state=/已收藏|取消收藏/.test(save.textContent);save.setAttribute("aria-pressed",String(state))};reflect();new MutationObserver(reflect).observe(save,{childList:true,subtree:true,characterData:true})}
+}
+window.addEventListener("DOMContentLoaded",()=>{refreshAtlasCopy();installSharing()},{once:true});
+
+let atlasPlace=null;
+const atlasFullProvince={"北京":"北京市","天津":"天津市","上海":"上海市","重庆":"重庆市","新疆":"新疆维吾尔自治区","西藏":"西藏自治区","广西":"广西壮族自治区","宁夏":"宁夏回族自治区","内蒙古":"内蒙古自治区","香港":"香港特别行政区","澳门":"澳门特别行政区"};
+const atlasPlaceKey=p=>p.join("/");
+const atlasShortCity=s=>s.replace(/(?:自治州|地区|市|区|县|盟|旗)$/u,"");
+let cachedPlaces;
+// 按附件 70212 的编号维护；每个字符串是一条独立行政路径。
+const archiveLocations={
+ 1: ["全国"],
+ 2: ["河北/保定市"],
+ 3: ["山东/济宁市/曲阜市"],
+ 4: ["辽宁/沈阳市"],
+ 5: ["上海/黄浦区"],
+ 6: ["安徽"],
+ 7: ["广东/潮州市"],
+ 8: ["四川"],
+ 9: ["四川/成都市/郫都区"],
+ 10: ["重庆/永川区","四川/绵阳市/三台县"],
+ 11: ["北京/海淀区"],
+ 12: ["北京"],
+ 13: ["重庆/涪陵区"],
+ 14: ["山西"],
+ 15: ["山西"],
+ 16: ["天津/和平区"],
+ 17: ["山西/运城市/稷山县"],
+ 18: ["天津/河西区"],
+ 19: ["上海/嘉定区"],
+ 20: ["山西/晋中市/太谷区"],
+ 21: ["吉林/四平市"],
+ 22: ["浙江/衢州市/柯城区"],
+ 23: ["浙江/丽水市/缙云县"],
+ 24: ["陕西/西安市"],
+ 25: ["陕西/西安市"],
+ 26: ["甘肃/兰州市"],
+ 27: ["宁夏/中卫市/中宁县"],
+ 28: ["新疆/喀什地区","新疆/和田地区","新疆/阿克苏地区","新疆/克孜勒苏柯尔克孜自治州","新疆/吐鲁番市","新疆/哈密市","新疆/乌鲁木齐市"],
+ 29: ["新疆/塔城地区/塔城市"],
+ 30: ["山东/淄博市/周村区"],
+ 31: ["山西/太原市"],
+ 32: ["广东/深圳市"],
+ 33: ["上海"],
+ 34: ["江苏/南京市"],
+ 35: ["陕西/西安市"],
+ 36: ["浙江/金华市"],
+ 37: ["云南/曲靖市/宣威市"],
+ 38: ["北京"],
+ 39: ["北京"],
+ 40: ["北京"],
+ 41: ["北京"],
+ 42: ["北京"],
+ 43: ["北京"],
+ 44: ["山西/晋中市/平遥县"],
+ 45: ["内蒙古/阿拉善盟"],
+ 46: ["宁夏/吴忠市"],
+ 47: ["北京"],
+ 48: ["山东/济南市/莱芜区"],
+ 49: ["山西/太原市"],
+ 50: ["北京"],
+ 51: ["福建/福州市"],
+ 52: ["河南/洛阳市"],
+ 53: ["北京/西城区"],
+ 54: ["浙江/嘉兴市"],
+ 55: ["内蒙古/锡林郭勒盟/正蓝旗"],
+ 56: ["吉林/延边朝鲜族自治州/延吉市"],
+ 57: ["安徽/淮南市"],
+ 58: ["山东/泰安市/泰山区"],
+ 59: ["山东/德州市"],
+ 60: ["山东/烟台市/招远市"],
+ 61: ["云南/红河哈尼族彝族自治州/蒙自市"],
+ 62: ["福建/三明市/沙县区"],
+ 63: ["河南/周口市/西华县"],
+ 64: ["湖南/长沙市"],
+ 65: ["广东/广州市"],
+ 66: ["广西/柳州市"],
+ 67: ["广西/桂林市"],
+ 68: ["贵州/黔东南苗族侗族自治州/凯里市"],
+ 69: ["澳门"],
+ 70: ["浙江/宁波市/象山县","浙江/舟山市/岱山县","山东/威海市/荣成市","山东/日照市","山东/青岛市/即墨区"],
+ 71: ["吉林/松原市/前郭尔罗斯蒙古族自治县"],
+ 72: ["广东/珠海市/斗门区"],
+ 73: ["江西/上饶市/万年县"],
+ 74: ["贵州/遵义市/道真仡佬族苗族自治县"],
+ 75: ["江苏/徐州市"],
+ 76: ["青海/海西蒙古族藏族自治州/德令哈市"]
+};
+function atlasPlaces(){
+ if(cachedPlaces)return cachedPlaces;
+ const byItem=new Map(), paths=new Map(), aliases=new Map();
+ function alias(k,p){
+  if(!k)return;
+  if(!aliases.has(k))aliases.set(k,new Map());
+  aliases.get(k).set(atlasPlaceKey(p),p);
+ }
+ function add(item,path){
+  if(!byItem.has(item.id))byItem.set(item.id,new Map());
+  for(let i=1;i<=path.length;i++){
+   const p=path.slice(0,i),key=atlasPlaceKey(p),last=p[i-1];paths.set(key,p);byItem.get(item.id).set(key,p);
+   alias(last,p);alias(atlasShortCity(last),p);alias(p.join(""),p);
+   const province=atlasFullProvince[p[0]]||p[0]+"省";
+   alias(province+p.slice(1).join(""),p);if(i===1)alias(province,p);
+   if(last==="郫都区")for(const prefix of ["","四川省","成都市","四川省成都市"])alias(prefix+"郫县",p);
+  }
+ }
+ for(const r of inventory){
+  for(const path of archiveLocations[r.n]){
+   const parts=path.split("/");add(r,parts);
+   const name=parts.at(-1);
+   const former={"莱芜区":["莱城区","莱芜市莱城区"],"即墨区":["即墨市"],"前郭尔罗斯蒙古族自治县":["前郭县","前郭"],"道真仡佬族苗族自治县":["道真县","道真"],"沙县区":["沙县"]};
+   for(const term of former[name]||[])alias(term,parts);
+  }
+ }
+ return cachedPlaces={paths,byItem,aliases};
+}
+function geographicPath(q) {
+ if(atlasPlace)return atlasPlace;
+ if(province)return [province];
+ const matches=atlasPlaces().aliases.get(q);
+ if(q!=="全国"&&matches?.size===1)return [...matches.values()][0];
+ const p=provinces.find(name=>q&&short(q)===name);
+ return p?[p]:null;
+}
+function renderPlaceTags(container,path){
+ const tags=make("div","","atlas-place-tags");
+ for(let depth=1;depth<=Math.min(2,path.length);depth++){
+  const parent=path.slice(0,depth),group=make("div","");
+  const options=[...atlasPlaces().paths.values()].filter(p=>p.length===depth+1&&parent.every((v,i)=>p[i]===v));
+  if(depth===2)group.className="subdistrict";
+  for(const option of options){
+   const selected=option[depth]===path[depth];
+   const chip=button(option[depth],()=>{
+    atlasPlace=selected?parent:option;province=atlasPlace[0];city="";query.value="";render();
+   });
+   chip.setAttribute("aria-pressed",String(selected));group.append(chip);
+  }
+  if(group.childElementCount)tags.append(group);
+ }
+ if(tags.childElementCount)container.append(tags);
+}
+let exploration={query:"",province:"",city:"",path:null};
+function changeView(next){
+ if(view===next)return;
+ if(view==="atlas")exploration={query:query.value,province,city,path:atlasPlace};
+ view=next;
+ const state=next==="atlas"?exploration:{query:"",province:"",city:"",path:null};
+ query.value=state.query;province=state.province;city=state.city;atlasPlace=state.path;
+ render();
+}
+
+const oldToNew=new Map();
+for(const item of inventory){
+  item.aliases=[];item.places=[];
+  for(const old of rows){
+    const part=old.name.split("（").pop().replace("）","");
+    const title=item.name;
+    const same=old.name===title||title.includes(part)||old.name.includes(title)||title.includes("豆豉")&&old.name.includes("豆豉")||title.startsWith("豆腐传统")&&old.name==="豆腐传统制作技艺";
+    if(same&&item.regions.includes(short(old.province))){
+      oldToNew.set(old.id,item.id);item.aliases.push(...old.aliases,old.name);
+      item.places.push(...[old.city,old.district,old.area].filter(Boolean));
+    }
+  }
+}
+const cityNames=["全国","保定","曲阜","沈阳","上海","徽州","潮州","四川","郫都","永川、三台","北京","北京","涪陵","山西","山西","天津","稷山","天津","南翔、嘉定","太谷","四平","衢州","缙云","西安","西安","兰州","中宁","新疆","新疆","周村","太原","深圳","上海","南京","西安","金华","宣威","北京","北京","北京","北京","北京","北京","平遥","阿拉善","吴忠","北京","莱芜","太原","北京","福州","洛阳","北京","嘉兴","内蒙古","延吉","淮南","泰安","德州","招远","蒙自","三明、沙县","西华","长沙","广州","柳州","桂林","凯里","澳门","象山、岱山、荣成、日照、即墨","查干湖","斗门","万年","贵州","徐州","德令哈"];
+for(const key of ["fav","recent"]){
+  try{const saved=JSON.parse(localStorage.getItem("weizhi."+key)||"[]");memory[key]=[...new Set(saved.map(id=>oldToNew.get(id)||id))];}catch{}
+}
+const scopeText="世界级非遗专题 · 2026 年“中餐”申遗档案";
+document.querySelector(".intro small").textContent=scopeText;
+document.querySelector(".intro p")?.remove();
+document.querySelector(".notes p").textContent="世界级入选项目为“中餐——中国人关于食物烹饪及享用的知识和实践”。本站按 UNESCO 第 02444 号申报档案中 ICH inventory（70212）第 2–28 页的 76 个编号整理。同一条目可涉及多个地区。项目简介和展开后的中文译文均据该附件整理。";
+const footerSource=document.querySelector(".notes a");
+footerSource.parentElement.replaceChildren(footerSource);
+const checkTab=button("我的打卡",()=>changeView("checked"));
+checkTab.dataset.view="checked";
+document.querySelector("nav [data-view=fav]").before(checkTab);
+document.querySelectorAll("nav [data-view]").forEach(tab=>tab.onclick=()=>changeView(tab.dataset.view));
+query.oninput=()=>{atlasPlace=null;province="";city="";view="atlas";render()};
+el("reset").onclick=()=>{atlasPlace=null;pick("")};
+try{const ids=JSON.parse(localStorage.getItem("weizhi.checked")||"[]");memory.checked=Array.isArray(ids)?ids.filter(id=>inventory.some(item=>item.id===id)):[];}catch{memory.checked=[];}
+const checkButton=button("标记打卡",()=>{
+  const id=current.id;
+  memory.checked=memory.checked.includes(id)?memory.checked.filter(value=>value!==id):[id,...memory.checked];
+  persist("checked");updateCheckButton();
+});
+function updateCheckButton(){
+  const checked=memory.checked.includes(current.id);
+  checkButton.textContent=checked?"已打卡 · 撤销":"标记打卡";
+  checkButton.setAttribute("aria-pressed",String(checked));
+}
+el("save").after(checkButton);
+function bindSearchAndDetail(search, dialog, closeButton, refreshPersonalList, searchAgain) {
+  closeButton.onclick = () => dialog.close();
+  dialog.onclose = () => refreshPersonalList();
+  search.addEventListener("keydown", event => {
+    if (event.key !== "Enter" || event.isComposing || event.keyCode === 229) return;
+    event.preventDefault();
+    searchAgain();
+  });
+}
+bindSearchAndDetail(query, el("detail"), el("detail").querySelector(".close"),
+  () => { if (view !== "atlas") render(); },
+  () => query.oninput());
+function locations(item){return [cityNames[item.n-1],...item.places].filter(Boolean).join("、");}
+render=function(){
+ const q=query.value.trim();const path=view==="atlas"?geographicPath(q):null;
+ const pool=view==="atlas"?inventory:memory[view].map(id=>inventory.find(r=>r.id===id)).filter(Boolean);
+ const key=path?atlasPlaceKey(path):null;
+ const list=key?pool.filter(r=>atlasPlaces().byItem.get(r.id)?.has(key)):
+  pool.filter(r=>!q||[r.name,r.english,...r.aliases,...r.regions,locations(r),r.community].some(v=>v?.toLowerCase().includes(q.toLowerCase())));
+ const counts={};for(const r of inventory)for(const p of r.regions)counts[p]=(counts[p]||0)+1;
+ const active=path?[path[0]]:q||view!=="atlas"?[...new Set(list.flatMap(r=>r.regions))]:[];
+ window.drawMap(el("map"),{counts,active,onPick:p=>{atlasPlace=null;pick(short(p))}});
+ el("mapTitle").textContent=path?.at(-1)||(q?"搜索结果分布":"全国总览");
+ el("crumb").textContent=path?["全国",atlasFullProvince[path[0]]||path[0]+"省",...path.slice(1)].join(" / "):"全国";
+ el("listTitle").textContent={atlas:"档案条目",fav:"我的收藏",recent:"浏览记录",checked:"我的打卡"}[view];
+ el("summary").textContent=(view==="atlas"?"":"当前浏览器 · ")+list.length+" 条";
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
+ const f=el("filters");f.replaceChildren();
+ if(path)renderPlaceTags(f,path);
+ if(view==="recent"&&list.length)f.append(button("清空记录",()=>{if(confirm("清空当前浏览器的浏览记录？")){memory.recent=[];persist("recent");render();}}));
+ const wrap=el("list");wrap.replaceChildren();
+ for(const r of list){const b=button("",()=>show(r));b.className="entry";b.append(make("b",r.name),make("span",r.regions.join("、")),make("span",r.summary));wrap.append(b);}
+ if(!list.length)wrap.append(make("p",q||province?"当前档案范围内暂无匹配条目。":view==="checked"?"打开体验过的项目，点击“标记已打卡”，即可在这里查看清单和地图。":view==="fav"?"打开条目即可收藏。":"打开条目即可留下浏览记录。","empty"));
+};
+show=function(r){
+ current=r;memory.recent=[r.id,...memory.recent.filter(id=>id!==r.id)].slice(0,50);persist("recent");
+ el("detail").querySelector("small").textContent="世界级 · 中餐申遗档案第 "+r.n+" 项";
+ el("dName").textContent=r.name;
+ const facts=el("facts");facts.replaceChildren();
+ facts.append(make("dt","项目简介"),make("dd",r.summary),make("dt","地理分布"),make("dd",r.regions.join("、")));
+ const places=make("dd","");
+ for(const route of archiveLocations[r.n])places.append(make("p",route.split("/").join(" › ")));
+ facts.append(make("dt","地图归类"),places);
+ const translation=window.atlasChinese[r.n];
+ const community=make("dd","");
+ for(const part of translation.community.split(/(?=代表性(?:社区|团体|传承人|个人)[：:])/u).filter(Boolean))community.append(make("p",part.trim()));
+ facts.append(make("dt","相关社区与团体"),community);
+ const aliases=[...new Set(r.aliases)].filter(value=>value!==r.name);
+ if(aliases.length)facts.append(make("dt","相关名称"),make("dd",aliases.join("、")));
+ const links=el("sources");links.replaceChildren();
+ const details=document.createElement("details"),toggle=make("summary","点击展开 · 档案介绍全文");
+ details.append(toggle,make("p",translation.description));details.ontoggle=()=>{toggle.textContent=details.open?"点击收起 · 档案介绍全文":"点击展开 · 档案介绍全文";};
+ links.append(details);
+ const citation=make("p","资料来源：UNESCO“中餐”申报档案 02444，附件 ICH inventory（70212），第 "+r.n+" 项，PDF 第 "+r.page+" 页起。","citation");
+ el("detail").querySelector(".citation")?.remove();el("detail").querySelector(".dialog-body").append(citation);
+ updateCheckButton();
+ saveLabel();el("detail").showModal();el("detail").querySelector(".dialog-body").scrollTop=0;
+};
+render();
+</script></html>
