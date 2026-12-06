@@ -1646,14 +1646,15 @@ function installSharing() {
   c.fillStyle="#92503a";c.fillRect(48,45,6,36);
   c.font="24px sans-serif";c.fillText("世界级非遗 · 2026 年「中餐」申遗档案",68,73);
   c.fillStyle="#214c3a";c.font="bold 54px serif";c.fillText(siteName,48,159);
-  const selected=new Set(records.flatMap(r=>r.regions));
+  const covered=new Set(inventory.flatMap(r=>r.regions));
+  const selected=new Set(kind==="site"?[]:records.flatMap(r=>r.regions));
   c.font="26px sans-serif";
   c.fillText(kind==="site"?"探索全国 "+inventory.length+" 条档案":(kind==="fav"?"我的收藏":"我的打卡地图")+" · "+records.length+" 条",50,220);
   mapTiles.forEach(([name,x,y])=>{
    if(name==="·")return;
    const left=48+x*102,top=265+y*43;
-   c.fillStyle=selected.has(name)?"#924632":"#e4e9da";c.fillRect(left,top,84,38);
-   c.fillStyle=selected.has(name)?"#fffbea":"#546354";c.font="21px sans-serif";c.textAlign="center";c.fillText(name,left+42,top+26);
+   c.fillStyle=selected.has(name)?"#943e2f":covered.has(name)?"#e9b59b":"#e4e8dd";c.fillRect(left,top,84,38);
+   c.fillStyle=selected.has(name)?"#fff":covered.has(name)?"#522d20":"#394c40";c.font="21px sans-serif";c.textAlign="center";c.fillText(name,left+42,top+26);
   });
   c.textAlign="left";c.font="26px sans-serif";c.fillStyle="#283f33";
   names.forEach((name,index)=>c.fillText(name,50,650+index*40));
