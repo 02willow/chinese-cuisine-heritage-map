@@ -6,7 +6,9 @@
 Explore Chinese culinary heritage through an interactive regional map, save entries, and keep a personal record of the traditions you have experienced.
 
 **[访问网站 · Live Website](https://02willow.github.io/chinese-cuisine-heritage-map/)**  
-[中文说明](#中文说明) · [English](#english)
+[中文说明](#中文说明) · [English](#english) · [功能预览 · Screenshots](#screenshots)
+
+![首页：全国地图与档案条目列表 · Homepage: national map and archive entries](homepage.jpg)
 
 ---
 
@@ -26,6 +28,24 @@ Explore Chinese culinary heritage through an interactive regional map, save entr
 - **个人记录** — 收藏条目、标记打卡，查看最近浏览记录。
 - **图片分享** — 生成网站推荐图片、打卡清单图片或收藏清单图片，保留站名与网址。
 - **记录备份** — 导出、导入打卡和收藏，导入时合并去重。
+
+<a id="screenshots"></a>
+
+### 功能预览 · Feature Preview
+
+**搜索地名，查看相关条目 · Search by place**
+
+搜索「西安」，联动查看地图中的地区与对应档案条目。  
+Search for “西安” (Xi’an) to see the region and matching archive entries.
+
+![搜索西安的地图与条目列表 · Search results for Xi’an](search-xian.jpg)
+
+**点开条目，查看介绍与出处 · Read entry details and sources**
+
+以「天津狗不理包子制作技艺」为例，查看简介、地图归类、相关社区与档案出处，也可以收藏或标记打卡。  
+Open an entry to read its summary, geographic classification, associated communities, and source reference, then save it or mark a check-in.
+
+![天津狗不理包子条目详情 · Tianjin Goubuli steamed bun entry details](entry-detail.jpg)
 
 ### 数据整理与实现
 
@@ -73,6 +93,8 @@ The website covers **76 numbered entries** from pages 2–28 of the ICH inventor
 - **Personal records** — Save favorites, mark check-ins, and revisit recently viewed entries.
 - **Shareable images** — Generate website, check-in, and favorites images that include the website name and URL.
 - **Backup and restore** — Export and import check-ins and favorites, merging records and removing duplicates.
+
+[View feature screenshots](#screenshots)
 
 ### Data Organization and Implementation
 
